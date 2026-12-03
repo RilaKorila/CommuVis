@@ -1,0 +1,31 @@
+{
+  "timestamps": [0, 1],
+  "communities": [
+    {"timestamp": 0, "communityId": "s1", "dynamicCommunityId": "dyn-0", "nodeIds": ["a", "b"], "size": 2},
+    {"timestamp": 0, "communityId": "s2", "dynamicCommunityId": "dyn-1", "nodeIds": ["c", "d"], "size": 2},
+    {"timestamp": 1, "communityId": "t1", "dynamicCommunityId": "dyn-0", "nodeIds": ["a", "c"], "size": 2},
+    {"timestamp": 1, "communityId": "t2", "dynamicCommunityId": "dyn-1", "nodeIds": ["b", "d"], "size": 2}
+  ],
+  "transitions": [
+    {"transitionId": "tr-s1-t1", "sourceTimestamp": 0, "targetTimestamp": 1, "sourceCommunityId": "s1", "targetCommunityId": "t1", "overlapCount": 1, "sourceInclusion": 0.5, "targetInclusion": 0.5, "jaccard": 0.3333333333333333, "nodeIds": ["a"], "eventGroupIds": ["event-complex"]},
+    {"transitionId": "tr-s1-t2", "sourceTimestamp": 0, "targetTimestamp": 1, "sourceCommunityId": "s1", "targetCommunityId": "t2", "overlapCount": 1, "sourceInclusion": 0.5, "targetInclusion": 0.5, "jaccard": 0.3333333333333333, "nodeIds": ["b"], "eventGroupIds": ["event-complex"]},
+    {"transitionId": "tr-s2-t1", "sourceTimestamp": 0, "targetTimestamp": 1, "sourceCommunityId": "s2", "targetCommunityId": "t1", "overlapCount": 1, "sourceInclusion": 0.5, "targetInclusion": 0.5, "jaccard": 0.3333333333333333, "nodeIds": ["c"], "eventGroupIds": ["event-complex"]},
+    {"transitionId": "tr-s2-t2", "sourceTimestamp": 0, "targetTimestamp": 1, "sourceCommunityId": "s2", "targetCommunityId": "t2", "overlapCount": 1, "sourceInclusion": 0.5, "targetInclusion": 0.5, "jaccard": 0.3333333333333333, "nodeIds": ["d"], "eventGroupIds": ["event-complex"]}
+  ],
+  "events": [
+    {"eventGroupId": "event-complex", "eventType": "complex", "sourceTimestamp": 0, "targetTimestamp": 1, "sourceCommunityIds": ["s1", "s2"], "targetCommunityIds": ["t1", "t2"], "transitionIds": ["tr-s1-t1", "tr-s1-t2", "tr-s2-t1", "tr-s2-t2"], "flowCount": 4}
+  ],
+  "metadata": {
+    "communityIdScope": "timestamp-local",
+    "dynamicCommunityIdAvailable": true,
+    "eventClassificationBasis": "accepted_transition_edges",
+    "birthDeathSemantics": "no_accepted_edge_after_transition_policy",
+    "transitionEdgePolicy": {
+      "minOverlapCount": 1,
+      "minDirectionalInclusion": 0.0,
+      "directionalInclusionMode": "source_or_target",
+      "minJaccard": null,
+      "jaccardMode": "confidence_only"
+    }
+  }
+}

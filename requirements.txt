@@ -1,0 +1,12 @@
+rdyn
+tqdm
+python-igraph
+leidenalg
+cdlib
+networkx==3.6.1
+
+matplotlib
+tnetwork
+plotly==6.5.2
+jsonschema==4.25.1
+pytest==8.4.2

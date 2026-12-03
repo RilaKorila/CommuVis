@@ -1,0 +1,29 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "x": 1.0,
+      "y": 2.0,
+      "metanodeId": "c0",
+      "communityId": "c0",
+      "dynamicCommunityId": "dyn-0",
+      "eventGroupIds": []
+    },
+    {
+      "id": "n2",
+      "x": 3.0,
+      "y": 4.0,
+      "metanodeId": "c0",
+      "communityId": "c0",
+      "dynamicCommunityId": "dyn-0",
+      "eventGroupIds": []
+    }
+  ],
+  "links": [
+    {
+      "id": "edge:0:n1->n2",
+      "source": "n1",
+      "target": "n2"
+    }
+  ]
+}

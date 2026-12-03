@@ -1,0 +1,27 @@
+{
+  "timestamps": [0],
+  "communities": [
+    {
+      "timestamp": 0,
+      "communityId": "c0",
+      "dynamicCommunityId": "dyn-0",
+      "nodeIds": ["n1", "n2"],
+      "size": 2
+    }
+  ],
+  "transitions": [],
+  "events": [],
+  "metadata": {
+    "communityIdScope": "timestamp-local",
+    "dynamicCommunityIdAvailable": true,
+    "eventClassificationBasis": "accepted_transition_edges",
+    "birthDeathSemantics": "no_accepted_edge_after_transition_policy",
+    "transitionEdgePolicy": {
+      "minOverlapCount": 2,
+      "minDirectionalInclusion": 0.1,
+      "directionalInclusionMode": "source_or_target",
+      "minJaccard": null,
+      "jaccardMode": "confidence_only"
+    }
+  }
+}

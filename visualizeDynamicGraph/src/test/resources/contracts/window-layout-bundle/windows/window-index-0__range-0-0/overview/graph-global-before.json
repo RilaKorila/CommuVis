@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "boneExtraction": {
+      "mode": "overview",
+      "selectedTimestampRange": {
+        "startTimestamp": 0,
+        "endTimestamp": 0
+      },
+      "boneBudget": 1.0,
+      "boundaryPolicy": "strict",
+      "protectedEventTypes": ["split", "merge", "complex"]
+    }
+  },
+  "nodes": [
+    {
+      "id": "dyn-0",
+      "x": 10.0,
+      "y": 20.0,
+      "metanodeId": "dyn-0",
+      "score": 2.0,
+      "role": "scored",
+      "selectionReasons": ["overview_score"],
+      "selectionScore": 2.0,
+      "layoutWeight": 2.0
+    }
+  ],
+  "structural_links": [],
+  "transition_links": []
+}

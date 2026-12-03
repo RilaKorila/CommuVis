@@ -1,0 +1,310 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "community-transition-graph.schema.json",
+  "title": "Community Transition Graph",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "timestamps",
+    "communities",
+    "transitions",
+    "events",
+    "metadata"
+  ],
+  "properties": {
+    "timestamps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/longInteger"
+      },
+      "uniqueItems": true
+    },
+    "communities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/community"
+      }
+    },
+    "transitions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/transition"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    },
+    "metadata": {
+      "$ref": "#/$defs/metadata"
+    }
+  },
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "pattern": ".*\\S.*"
+    },
+    "stringArray": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonEmptyString"
+      },
+      "uniqueItems": true
+    },
+    "ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "community": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "timestamp",
+        "communityId",
+        "dynamicCommunityId",
+        "nodeIds",
+        "size"
+      ],
+      "properties": {
+        "timestamp": {
+          "$ref": "#/$defs/longInteger"
+        },
+        "communityId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "dynamicCommunityId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "nodeIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "size": {
+          "$ref": "#/$defs/positiveInt"
+        }
+      }
+    },
+    "transition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "transitionId",
+        "sourceTimestamp",
+        "targetTimestamp",
+        "sourceCommunityId",
+        "targetCommunityId",
+        "overlapCount",
+        "sourceInclusion",
+        "targetInclusion",
+        "jaccard",
+        "nodeIds",
+        "eventGroupIds"
+      ],
+      "properties": {
+        "transitionId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceTimestamp": {
+          "$ref": "#/$defs/longInteger"
+        },
+        "targetTimestamp": {
+          "$ref": "#/$defs/longInteger"
+        },
+        "sourceCommunityId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "targetCommunityId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "overlapCount": {
+          "$ref": "#/$defs/positiveInt"
+        },
+        "sourceInclusion": {
+          "$ref": "#/$defs/ratio"
+        },
+        "targetInclusion": {
+          "$ref": "#/$defs/ratio"
+        },
+        "jaccard": {
+          "$ref": "#/$defs/ratio"
+        },
+        "nodeIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "eventGroupIds": {
+          "$ref": "#/$defs/stringArray"
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "eventGroupId",
+        "eventType",
+        "sourceTimestamp",
+        "targetTimestamp",
+        "sourceCommunityIds",
+        "targetCommunityIds",
+        "transitionIds",
+        "flowCount"
+      ],
+      "properties": {
+        "eventGroupId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "eventType": {
+          "enum": [
+            "split",
+            "merge",
+            "birth",
+            "death",
+            "complex"
+          ]
+        },
+        "sourceTimestamp": {
+          "$ref": "#/$defs/longInteger"
+        },
+        "targetTimestamp": {
+          "$ref": "#/$defs/longInteger"
+        },
+        "sourceCommunityIds": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "targetCommunityIds": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "transitionIds": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "flowCount": {
+          "$ref": "#/$defs/nonNegativeInt"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "eventType": {
+                "const": "complex"
+              }
+            },
+            "required": [
+              "eventType"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sourceCommunityIds": {
+                "minItems": 2
+              },
+              "targetCommunityIds": {
+                "minItems": 2
+              },
+              "transitionIds": {
+                "minItems": 1
+              },
+              "flowCount": {
+                "minimum": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "communityIdScope",
+        "dynamicCommunityIdAvailable",
+        "eventClassificationBasis",
+        "birthDeathSemantics",
+        "transitionEdgePolicy"
+      ],
+      "properties": {
+        "communityIdScope": {
+          "const": "timestamp-local"
+        },
+        "dynamicCommunityIdAvailable": {
+          "const": true
+        },
+        "eventClassificationBasis": {
+          "const": "accepted_transition_edges"
+        },
+        "birthDeathSemantics": {
+          "const": "no_accepted_edge_after_transition_policy"
+        },
+        "transitionEdgePolicy": {
+          "$ref": "#/$defs/policy"
+        }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minOverlapCount",
+        "minDirectionalInclusion",
+        "directionalInclusionMode",
+        "minJaccard",
+        "jaccardMode"
+      ],
+      "properties": {
+        "minOverlapCount": {
+          "$ref": "#/$defs/positiveInt"
+        },
+        "minDirectionalInclusion": {
+          "$ref": "#/$defs/ratio"
+        },
+        "directionalInclusionMode": {
+          "const": "source_or_target"
+        },
+        "minJaccard": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/ratio"
+            }
+          ]
+        },
+        "jaccardMode": {
+          "enum": [
+            "confidence_only",
+            "filter"
+          ]
+        }
+      }
+    },
+    "longInteger": {
+      "type": "integer",
+      "minimum": -9223372036854775808,
+      "maximum": 9223372036854775807
+    },
+    "positiveInt": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "nonNegativeInt": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2147483647
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "boneModes": [
+    "overview"
+  ],
+  "windows": [
+    {
+      "windowId": "window-index-0__range-0-0",
+      "startIndex": 0,
+      "timestamps": [
+        0
+      ],
+      "containedEventGroupIds": [],
+      "layoutPaths": {
+        "overview": "windows/window-index-0__range-0-0/overview"
+      }
+    }
+  ]
+}
