@@ -1,0 +1,37 @@
+:host { color: #17293c; font-family: system-ui, sans-serif; }
+#study-root { max-width: 1150px; margin: 0 auto; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-weight: 650; }
+header:has(+ .selected-group) { margin-bottom: 4px; }
+.preview { font-size: .78rem; font-weight: 600; background: #ffefc7; color: #704400; border-radius: 5px; padding: 4px 8px; }
+.panel { background: #fff; color: #17293c; border: 1px solid #d2dce6; border-radius: 12px; padding: 20px 24px; }
+h1 { font-size: 1.6rem; line-height: 1.28; margin: 0 0 12px; }
+h1:focus { outline: none; }
+p { margin: 0 0 10px; }
+li { margin-bottom: 8px; }
+.introduction p { margin-bottom: 16px; }
+.split-actions { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.split-actions .action { margin-right: 0; }
+.muted { color: #47596c; }
+.prompt { font-weight: 650; }
+.error { color: #a12622; }
+img { display: block; width: auto; height: auto; max-width: 100%; max-height: 50vh; margin: 12px 0; }
+fieldset { border: 0; margin: 8px 0 12px; padding: 0; min-width: 0; }
+legend { font-weight: 650; margin-bottom: 8px; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+label { display: inline-flex; align-items: center; gap: 7px; border: 1px solid #becddd; border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+label:has(:checked) { background: #e9f2ff; border-color: #285c97; }
+input { accent-color: #285c97; }
+.action { background: #184f82; color: white; border: 1px solid transparent; border-radius: 6px; padding: 9px 15px; margin: 4px 8px 0 0; font: inherit; font-weight: 600; cursor: pointer; }
+.action.secondary { background: #fff; color: #184f82; border-color: #184f82; }
+.action:disabled { background: #e1e6ec; color: #505a65; cursor: default; }
+.action:focus-visible, input:focus-visible { outline: 3px solid #2782ce; outline-offset: 2px; }
+[hidden] { display: none !important; }
+.completion-splash { min-height: 180px; display: grid; align-content: center; justify-items: center; gap: 12px; }
+.completion-splash h1 { margin: 0; }
+.completion-mark { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #e6f4ed; color: #206143; font-size: 1.65rem; }
+
+.student-id-label { display: flex; flex-direction: column; align-items: flex-start; border: 0; padding: 0; margin: 12px 0; font-weight: 650; cursor: default; }
+.student-id-label input { width: min(100%, 300px); box-sizing: border-box; border: 1px solid #becddd; border-radius: 6px; padding: 8px 12px; font: inherit; font-weight: 400; }
+.languages { margin-left: auto; display: flex; gap: 4px; }
+.languages .action { margin: 0; padding: 4px 9px; background: #fff; color: #184f82; border-color: #becddd; }
+.languages .action[aria-pressed="true"] { background: #184f82; color: #fff; border-color: #184f82; }

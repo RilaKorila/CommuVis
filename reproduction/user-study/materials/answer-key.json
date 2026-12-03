@@ -1,0 +1,12 @@
+{
+  "stimulus_manifest_version": "annotated-20261121-v3",
+  "correct_option_ids": {
+    "P0": "D",
+    "Q1": "A",
+    "Q2": "B",
+    "Q6": "C",
+    "Q3": "C",
+    "Q4": "A",
+    "Q5": "D"
+  }
+}

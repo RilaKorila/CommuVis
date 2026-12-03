@@ -1,0 +1,344 @@
+{
+  "study_version": "annotated-review-20261121-v3",
+  "stimulus_manifest_version": "annotated-20261121-v3",
+  "assignment_version": "rotation-6q-v2",
+  "ready_for_participants": true,
+  "layout_conditions": {
+    "L1": {
+      "researcher_algorithm_name": "Graph View A"
+    },
+    "L2": {
+      "researcher_algorithm_name": "Graph View B"
+    },
+    "L3": {
+      "researcher_algorithm_name": "Graph View C"
+    }
+  },
+  "groups": {
+    "A": {
+      "display_name": "Group A",
+      "trials": [
+        {
+          "question_id": "Q1",
+          "layout_condition_id": "L1"
+        },
+        {
+          "question_id": "Q2",
+          "layout_condition_id": "L2"
+        },
+        {
+          "question_id": "Q6",
+          "layout_condition_id": "L3"
+        },
+        {
+          "question_id": "Q3",
+          "layout_condition_id": "L3"
+        },
+        {
+          "question_id": "Q4",
+          "layout_condition_id": "L1"
+        },
+        {
+          "question_id": "Q5",
+          "layout_condition_id": "L2"
+        }
+      ]
+    },
+    "B": {
+      "display_name": "Group B",
+      "trials": [
+        {
+          "question_id": "Q1",
+          "layout_condition_id": "L2"
+        },
+        {
+          "question_id": "Q2",
+          "layout_condition_id": "L3"
+        },
+        {
+          "question_id": "Q6",
+          "layout_condition_id": "L1"
+        },
+        {
+          "question_id": "Q3",
+          "layout_condition_id": "L1"
+        },
+        {
+          "question_id": "Q4",
+          "layout_condition_id": "L2"
+        },
+        {
+          "question_id": "Q5",
+          "layout_condition_id": "L3"
+        }
+      ]
+    },
+    "C": {
+      "display_name": "Group C",
+      "trials": [
+        {
+          "question_id": "Q1",
+          "layout_condition_id": "L3"
+        },
+        {
+          "question_id": "Q2",
+          "layout_condition_id": "L1"
+        },
+        {
+          "question_id": "Q6",
+          "layout_condition_id": "L2"
+        },
+        {
+          "question_id": "Q3",
+          "layout_condition_id": "L2"
+        },
+        {
+          "question_id": "Q4",
+          "layout_condition_id": "L3"
+        },
+        {
+          "question_id": "Q5",
+          "layout_condition_id": "L1"
+        }
+      ]
+    }
+  },
+  "practice": {
+    "question_id": "P0",
+    "prompt": "左の図でPとつながり、右の図でX・Yの両方とつながるコミュニティは、A〜Dのどれですか？",
+    "definition": "左右の図は、連続する2つのタイムスタンプのグラフを表しています。左の図のコミュニティPは、右の図ではXとYの2つに分裂しています。左右で同じ記号がふられているコミュニティは、隣り合うタイムスタンプにおいて同一のコミュニティです。",
+    "option_ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "stimulus_id": "P0-practice",
+    "image_path": "assets/annotated-20261121-v3/P0-practice.jpg",
+    "sha256": "cfab5ce8624fec31761296dd17b2dd7d1821990189c176fcbc6a6c6f03b12852",
+    "feedback": "正解はDです。左ではDとPの間に線があります。右ではDとX、DとYの間に線があります。",
+    "dataset_id": "Jiawei_Han",
+    "event_id": "jiawei2011",
+    "source_timestamp": 2011,
+    "target_timestamp": 2012
+  },
+  "questions": {
+    "Q1": {
+      "prompt": "左の図でPとつながり、右の図でX・Yの両方とつながるコミュニティは、A〜Dのどれですか？",
+      "definition": "左右の図は、連続する2つのタイムスタンプのグラフを表しています。左の図のコミュニティPは、右の図ではXとYの2つに分裂しています。左右で同じ記号がふられているコミュニティは、隣り合うタイムスタンプにおいて同一のコミュニティです。",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "dataset_id": "Hai_Jin",
+      "event_id": "hai",
+      "source_timestamp": 2017,
+      "target_timestamp": 2018,
+      "variants": {
+        "L1": {
+          "stimulus_id": "Q1-L1",
+          "image_path": "assets/annotated-20261121-v3/Q1-L1.jpg",
+          "sha256": "17861254eff6dc30837034dd9ad6fe9a25de97129de294ea00044fd07895a93e"
+        },
+        "L2": {
+          "stimulus_id": "Q1-L2",
+          "image_path": "assets/annotated-20261121-v3/Q1-L2.jpg",
+          "sha256": "bd10416785b53e15d9987cb3df39807bf9783c58df4d12473ba05d8e2deefa6c"
+        },
+        "L3": {
+          "stimulus_id": "Q1-L3",
+          "image_path": "assets/annotated-20261121-v3/Q1-L3.jpg",
+          "sha256": "e824cc564adb99572b51bb4415ea8ffe20e41c3693587a2fb664ca1eabd44f93"
+        }
+      }
+    },
+    "Q2": {
+      "prompt": "左の図でPとつながり、右の図でX・Yの両方とつながるコミュニティは、A〜Dのどれですか？",
+      "definition": "左右の図は、連続する2つのタイムスタンプのグラフを表しています。左の図のコミュニティPは、右の図ではXとYの2つに分裂しています。左右で同じ記号がふられているコミュニティは、隣り合うタイムスタンプにおいて同一のコミュニティです。",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "dataset_id": "DBLP_Wen_Gao_0001_Smoothed-Graph_alpha-0.9_seed-42",
+      "event_id": "wen",
+      "source_timestamp": 2014,
+      "target_timestamp": 2015,
+      "variants": {
+        "L1": {
+          "stimulus_id": "Q2-L1",
+          "image_path": "assets/annotated-20261121-v3/Q2-L1.jpg",
+          "sha256": "0d06335aed02c90978120a1589bb559798ea031436b5008095283a5b6a7a9a79"
+        },
+        "L2": {
+          "stimulus_id": "Q2-L2",
+          "image_path": "assets/annotated-20261121-v3/Q2-L2.jpg",
+          "sha256": "01e8dc62bf9c430aed8469e0629b336f7f0b19c4d3b77c8dfd1fa73da9bcd0e1"
+        },
+        "L3": {
+          "stimulus_id": "Q2-L3",
+          "image_path": "assets/annotated-20261121-v3/Q2-L3.jpg",
+          "sha256": "7b3186c02c13fb4f4aa5818b81432000659817878d7500f76c3d6fd3cff1544e"
+        }
+      }
+    },
+    "Q3": {
+      "prompt": "左の図でPとつながり、右の図でX・Yの片方だけとつながるコミュニティは、A〜Dのどれですか？",
+      "definition": "左右の図は、連続する2つのタイムスタンプのグラフを表しています。左の図のコミュニティPは、右の図ではXとYの2つに分裂しています。左右で同じ記号がふられているコミュニティは、隣り合うタイムスタンプにおいて同一のコミュニティです。",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "dataset_id": "Jiawei_Han",
+      "event_id": "jiawei2014",
+      "source_timestamp": 2014,
+      "target_timestamp": 2015,
+      "variants": {
+        "L1": {
+          "stimulus_id": "Q3-L1",
+          "image_path": "assets/annotated-20261121-v3/Q3-L1.jpg",
+          "sha256": "f9419d2c6aa60594bcc3cbf92239a88b2c9bc5b3728d262641bc159f74ad78aa"
+        },
+        "L2": {
+          "stimulus_id": "Q3-L2",
+          "image_path": "assets/annotated-20261121-v3/Q3-L2.jpg",
+          "sha256": "e405864c2550ff9288aa001f5d32db6d9b603be2beb84132377520e038b02499"
+        },
+        "L3": {
+          "stimulus_id": "Q3-L3",
+          "image_path": "assets/annotated-20261121-v3/Q3-L3.jpg",
+          "sha256": "b476b81e77bd6f60ac3a466194afa7a5d18dd53f208e58d7e865adb7b8a87a48"
+        }
+      }
+    },
+    "Q4": {
+      "prompt": "左の図でPとつながり、右の図でX・Yの両方とつながるコミュニティは、A〜Dのどれですか？",
+      "definition": "左右の図は、連続する2つのタイムスタンプのグラフを表しています。左の図のコミュニティPは、右の図ではXとYの2つに分裂しています。左右で同じ記号がふられているコミュニティは、隣り合うタイムスタンプにおいて同一のコミュニティです。",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "dataset_id": "RDyn_deg-15_q-0.4_seed-42",
+      "event_id": "rdyn16",
+      "source_timestamp": 16,
+      "target_timestamp": 19,
+      "variants": {
+        "L1": {
+          "stimulus_id": "Q4-L1",
+          "image_path": "assets/annotated-20261121-v3/Q4-L1.jpg",
+          "sha256": "ebbedc42af26504c5d11da54ec441a3575d053a873a7bfc26b2a5e5a39325c83"
+        },
+        "L2": {
+          "stimulus_id": "Q4-L2",
+          "image_path": "assets/annotated-20261121-v3/Q4-L2.jpg",
+          "sha256": "fed0b3818e156f15a09814dd666d3433f5058bcf0bdd790f8f30b7f869103e15"
+        },
+        "L3": {
+          "stimulus_id": "Q4-L3",
+          "image_path": "assets/annotated-20261121-v3/Q4-L3.jpg",
+          "sha256": "0ab3099ab4c52de0d8f0ad5ff57582b78925eee77d45cf39189f54356a526748"
+        }
+      }
+    },
+    "Q5": {
+      "prompt": "左の図でPとつながり、右の図でX・Yの両方とつながるコミュニティは、A〜Dのどれですか？",
+      "definition": "左右の図は、連続する2つのタイムスタンプのグラフを表しています。左の図のコミュニティPは、右の図ではXとYの2つに分裂しています。左右で同じ記号がふられているコミュニティは、隣り合うタイムスタンプにおいて同一のコミュニティです。",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "dataset_id": "RDyn_deg-15_q-0.3_seed-42",
+      "event_id": "rdyn241",
+      "source_timestamp": 241,
+      "target_timestamp": 299,
+      "variants": {
+        "L1": {
+          "stimulus_id": "Q5-L1",
+          "image_path": "assets/annotated-20261121-v3/Q5-L1.jpg",
+          "sha256": "344d74dddcc3aadfc211632964679ec519419426604e43d3c46717d9a533fe6a"
+        },
+        "L2": {
+          "stimulus_id": "Q5-L2",
+          "image_path": "assets/annotated-20261121-v3/Q5-L2.jpg",
+          "sha256": "92d8cee45eb0530a1e8d868aceacb6f6cc09b7a24fc65f6bbf4f4b614a6156d9"
+        },
+        "L3": {
+          "stimulus_id": "Q5-L3",
+          "image_path": "assets/annotated-20261121-v3/Q5-L3.jpg",
+          "sha256": "80de6f67038926d9f60b1f803995e18f535e1b7a68a2d5e7bbc143021244ec54"
+        }
+      }
+    },
+    "Q6": {
+      "prompt": "2010年にX・Yの少なくとも片方と直接つながり、2011年に統合後のPとも直接つながるコミュニティは、A〜Dのどれですか？",
+      "definition": "左右の図は、連続する2つのタイムスタンプのグラフを表しています。左の図のコミュニティXとYは、右の図ではPに統合されています。左右で同じ記号がふられているコミュニティは、隣り合うタイムスタンプにおいて同一のコミュニティです。",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "dataset_id": "Victor_C._M._Leung",
+      "event_id": "leung2010",
+      "source_timestamp": 2010,
+      "target_timestamp": 2011,
+      "variants": {
+        "L1": {
+          "stimulus_id": "Q6-L1",
+          "image_path": "assets/annotated-20261121-v3/Q6-L1.jpg",
+          "sha256": "4ac0c31bac6a0739bcf670f5b03e428f8f433ee429679bb7d9e8e1396380c0ee"
+        },
+        "L2": {
+          "stimulus_id": "Q6-L2",
+          "image_path": "assets/annotated-20261121-v3/Q6-L2.jpg",
+          "sha256": "47c6612a2b4e7faac9b6ea2f5d562ca760e80983dd48f764dc21c857845dd43e"
+        },
+        "L3": {
+          "stimulus_id": "Q6-L3",
+          "image_path": "assets/annotated-20261121-v3/Q6-L3.jpg",
+          "sha256": "bfeb11da132985cd6b15e4320bceb3cfc2aeb315ed07db8ca7fd18a85ec60249"
+        }
+      }
+    }
+  },
+  "confidence": {
+    "prompt": "今の回答に、どのくらい自信がありますか？",
+    "options": [
+      {
+        "value": 1,
+        "label": "まったく自信がない"
+      },
+      {
+        "value": 2,
+        "label": "あまり自信がない"
+      },
+      {
+        "value": 3,
+        "label": "どちらともいえない"
+      },
+      {
+        "value": 4,
+        "label": "やや自信がある"
+      },
+      {
+        "value": 5,
+        "label": "とても自信がある"
+      }
+    ],
+    "default": null
+  },
+  "display": {
+    "minimum_viewport_width": 900,
+    "minimum_viewport_height": 600,
+    "note": "実施端末での表示を確認するための暫定値。"
+  }
+}

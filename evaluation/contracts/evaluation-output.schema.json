@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Layout evaluation output record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dataset",
+    "window",
+    "timestamp",
+    "condition",
+    "mode",
+    "seed",
+    "commit",
+    "input_hash",
+    "weight",
+    "iteration",
+    "missing_reason",
+    "metric",
+    "value"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "evaluation-output/v1"
+    },
+    "dataset": {
+      "type": "string",
+      "minLength": 1
+    },
+    "window": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "timestamp": {
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "condition": {
+      "enum": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "mode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "commit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_hash": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "weight": {
+      "type": "number"
+    },
+    "iteration": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "missing_reason": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "metric": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value": {
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "value": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "missing_reason"
+        ],
+        "properties": {
+          "missing_reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "value": {
+            "type": "number"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "missing_reason": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

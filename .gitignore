@@ -8,3 +8,5 @@ __pycache__/
 /results/
 /evaluation_outputs/
 /visualizeDynamicGraph/outputs/
+/reproduction/user-study/.study-data/
+/reproduction/user-study/.streamlit/secrets.toml

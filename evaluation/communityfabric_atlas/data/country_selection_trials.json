@@ -1,0 +1,7279 @@
+[
+  {
+    "country_count": 100,
+    "threshold_usd": 25000000,
+    "selected_countries": [
+      "AFG",
+      "ARE",
+      "ARG",
+      "AUS",
+      "AUT",
+      "BEL",
+      "BEN",
+      "BFA",
+      "BGD",
+      "BGR",
+      "BHR",
+      "BLR",
+      "BRA",
+      "CAN",
+      "CHE",
+      "CHL",
+      "CHN",
+      "CIV",
+      "CMR",
+      "COL",
+      "CZE",
+      "DEU",
+      "DJI",
+      "DOM",
+      "DZA",
+      "ECU",
+      "EGY",
+      "ESP",
+      "EST",
+      "FIN",
+      "FRA",
+      "GBR",
+      "GEO",
+      "GRC",
+      "GTM",
+      "HKG",
+      "HND",
+      "HUN",
+      "IDN",
+      "IND",
+      "IRN",
+      "IRQ",
+      "ISR",
+      "ITA",
+      "JOR",
+      "JPN",
+      "KAZ",
+      "KEN",
+      "KGZ",
+      "KHM",
+      "KOR",
+      "KWT",
+      "LBN",
+      "LKA",
+      "LSO",
+      "LTU",
+      "LVA",
+      "MAR",
+      "MDG",
+      "MEX",
+      "MLI",
+      "MRT",
+      "MUS",
+      "MYS",
+      "NGA",
+      "NIC",
+      "NLD",
+      "NZL",
+      "OMN",
+      "PAK",
+      "PER",
+      "PHL",
+      "POL",
+      "PRT",
+      "PRY",
+      "QAT",
+      "ROU",
+      "RUS",
+      "SAU",
+      "SDN",
+      "SGP",
+      "SSD",
+      "SVK",
+      "SVN",
+      "SYR",
+      "TGO",
+      "THA",
+      "TJK",
+      "TKM",
+      "TUN",
+      "TUR",
+      "TWN",
+      "TZA",
+      "UGA",
+      "UKR",
+      "USA",
+      "UZB",
+      "VNM",
+      "YEM",
+      "ZAF"
+    ],
+    "by_year": {
+      "2010": {
+        "nodes": 76,
+        "directed_edges": 322,
+        "edges": 268,
+        "communities": 3,
+        "sizes": [
+          49,
+          23,
+          4
+        ],
+        "modularity": 0.2615,
+        "mean_conductance": 0.3994,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "ECU",
+            "GBR",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "ISR",
+            "JOR",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MRT",
+            "MUS",
+            "MYS",
+            "NGA",
+            "NIC",
+            "NLD",
+            "PAK",
+            "PER",
+            "PHL",
+            "SGP",
+            "TGO",
+            "THA",
+            "TKM",
+            "TWN",
+            "TZA",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "CHE",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GRC",
+            "HUN",
+            "ITA",
+            "MAR",
+            "MLI",
+            "POL",
+            "PRT",
+            "ROU",
+            "SVK",
+            "SYR",
+            "TJK",
+            "TUN",
+            "TUR",
+            "UKR"
+          ],
+          [
+            "IRN",
+            "KAZ",
+            "RUS",
+            "UZB"
+          ]
+        ]
+      },
+      "2011": {
+        "nodes": 80,
+        "directed_edges": 369,
+        "edges": 305,
+        "communities": 39,
+        "sizes": [
+          27,
+          14,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.1536,
+        "mean_conductance": 0.9615,
+        "groups": [
+          [
+            "ARE",
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CHN",
+            "COL",
+            "EGY",
+            "GBR",
+            "HKG",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MYS",
+            "NLD",
+            "PAK",
+            "PER",
+            "TGO",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "BEL",
+            "BGR",
+            "CHE",
+            "DEU",
+            "ESP",
+            "FRA",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "CZE",
+            "MLI"
+          ],
+          [
+            "RUS",
+            "TJK"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "ARG"
+          ],
+          [
+            "AUT"
+          ],
+          [
+            "BHR"
+          ],
+          [
+            "BLR"
+          ],
+          [
+            "CAN"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CIV"
+          ],
+          [
+            "CMR"
+          ],
+          [
+            "DOM"
+          ],
+          [
+            "DZA"
+          ],
+          [
+            "ECU"
+          ],
+          [
+            "GTM"
+          ],
+          [
+            "HND"
+          ],
+          [
+            "HUN"
+          ],
+          [
+            "ISR"
+          ],
+          [
+            "JOR"
+          ],
+          [
+            "KAZ"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "KHM"
+          ],
+          [
+            "MRT"
+          ],
+          [
+            "MUS"
+          ],
+          [
+            "NGA"
+          ],
+          [
+            "NIC"
+          ],
+          [
+            "PHL"
+          ],
+          [
+            "SAU"
+          ],
+          [
+            "SGP"
+          ],
+          [
+            "SVK"
+          ],
+          [
+            "SYR"
+          ],
+          [
+            "TKM"
+          ],
+          [
+            "TZA"
+          ],
+          [
+            "UKR"
+          ],
+          [
+            "UZB"
+          ],
+          [
+            "ZAF"
+          ]
+        ]
+      },
+      "2012": {
+        "nodes": 77,
+        "directed_edges": 331,
+        "edges": 277,
+        "communities": 28,
+        "sizes": [
+          29,
+          17,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.196,
+        "mean_conductance": 0.9146,
+        "groups": [
+          [
+            "ARE",
+            "AUS",
+            "BGD",
+            "BRA",
+            "CHN",
+            "COL",
+            "EGY",
+            "GBR",
+            "GRC",
+            "GTM",
+            "HKG",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MUS",
+            "MYS",
+            "PAK",
+            "PHL",
+            "SGP",
+            "THA",
+            "TKM",
+            "TWN",
+            "TZA",
+            "USA",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "CHE",
+            "CZE",
+            "DEU",
+            "ESP",
+            "FRA",
+            "HUN",
+            "ITA",
+            "MAR",
+            "MLI",
+            "POL",
+            "ROU",
+            "TJK",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "ECU",
+            "PER"
+          ],
+          [
+            "MEX",
+            "NIC"
+          ],
+          [
+            "NGA",
+            "PRT"
+          ],
+          [
+            "NLD",
+            "TGO"
+          ],
+          [
+            "RUS",
+            "UZB"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "ARG"
+          ],
+          [
+            "BEN"
+          ],
+          [
+            "BFA"
+          ],
+          [
+            "CAN"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CIV"
+          ],
+          [
+            "CMR"
+          ],
+          [
+            "DOM"
+          ],
+          [
+            "DZA"
+          ],
+          [
+            "HND"
+          ],
+          [
+            "ISR"
+          ],
+          [
+            "JOR"
+          ],
+          [
+            "KAZ"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "MRT"
+          ],
+          [
+            "SAU"
+          ],
+          [
+            "SVK"
+          ],
+          [
+            "UKR"
+          ],
+          [
+            "ZAF"
+          ]
+        ]
+      },
+      "2013": {
+        "nodes": 82,
+        "directed_edges": 350,
+        "edges": 298,
+        "communities": 46,
+        "sizes": [
+          27,
+          4,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.0666,
+        "mean_conductance": 0.9524,
+        "groups": [
+          [
+            "ARE",
+            "AUS",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CHN",
+            "CIV",
+            "COL",
+            "EGY",
+            "GBR",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MYS",
+            "PAK",
+            "PER",
+            "PHL",
+            "THA",
+            "TUR",
+            "TWN",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "ESP",
+            "FRA",
+            "MAR",
+            "TUN"
+          ],
+          [
+            "DEU",
+            "ITA",
+            "POL"
+          ],
+          [
+            "BEL",
+            "NLD"
+          ],
+          [
+            "CZE",
+            "MLI"
+          ],
+          [
+            "EST",
+            "RUS"
+          ],
+          [
+            "KAZ",
+            "LVA"
+          ],
+          [
+            "NGA",
+            "PRT"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "ARG"
+          ],
+          [
+            "AUT"
+          ],
+          [
+            "BEN"
+          ],
+          [
+            "BGR"
+          ],
+          [
+            "BHR"
+          ],
+          [
+            "CAN"
+          ],
+          [
+            "CHE"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CMR"
+          ],
+          [
+            "DOM"
+          ],
+          [
+            "DZA"
+          ],
+          [
+            "ECU"
+          ],
+          [
+            "GRC"
+          ],
+          [
+            "GTM"
+          ],
+          [
+            "HND"
+          ],
+          [
+            "HUN"
+          ],
+          [
+            "IRN"
+          ],
+          [
+            "ISR"
+          ],
+          [
+            "JOR"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "KHM"
+          ],
+          [
+            "MDG"
+          ],
+          [
+            "MRT"
+          ],
+          [
+            "MUS"
+          ],
+          [
+            "NIC"
+          ],
+          [
+            "ROU"
+          ],
+          [
+            "SDN"
+          ],
+          [
+            "SGP"
+          ],
+          [
+            "SVK"
+          ],
+          [
+            "SYR"
+          ],
+          [
+            "TGO"
+          ],
+          [
+            "TJK"
+          ],
+          [
+            "TKM"
+          ],
+          [
+            "TZA"
+          ],
+          [
+            "UKR"
+          ],
+          [
+            "UZB"
+          ]
+        ]
+      },
+      "2014": {
+        "nodes": 78,
+        "directed_edges": 319,
+        "edges": 273,
+        "communities": 28,
+        "sizes": [
+          32,
+          17,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.1862,
+        "mean_conductance": 0.9247,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CHN",
+            "CIV",
+            "COL",
+            "EGY",
+            "GRC",
+            "GTM",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MUS",
+            "MYS",
+            "NGA",
+            "PAK",
+            "PER",
+            "PHL",
+            "TGO",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "CZE",
+            "DEU",
+            "ESP",
+            "FRA",
+            "GBR",
+            "ITA",
+            "MAR",
+            "NLD",
+            "POL",
+            "PRT",
+            "ROU",
+            "RUS",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ],
+          [
+            "CAN",
+            "DOM"
+          ],
+          [
+            "IRN",
+            "UZB"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "BHR"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CMR"
+          ],
+          [
+            "ECU"
+          ],
+          [
+            "HND"
+          ],
+          [
+            "HUN"
+          ],
+          [
+            "ISR"
+          ],
+          [
+            "KAZ"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "KHM"
+          ],
+          [
+            "MDG"
+          ],
+          [
+            "MRT"
+          ],
+          [
+            "NIC"
+          ],
+          [
+            "SDN"
+          ],
+          [
+            "SGP"
+          ],
+          [
+            "SVK"
+          ],
+          [
+            "SYR"
+          ],
+          [
+            "TJK"
+          ],
+          [
+            "TKM"
+          ],
+          [
+            "TZA"
+          ],
+          [
+            "UKR"
+          ]
+        ]
+      },
+      "2015": {
+        "nodes": 76,
+        "directed_edges": 293,
+        "edges": 253,
+        "communities": 24,
+        "sizes": [
+          35,
+          16,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.1957,
+        "mean_conductance": 0.9076,
+        "groups": [
+          [
+            "ARE",
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "EGY",
+            "GBR",
+            "GTM",
+            "HKG",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MUS",
+            "MYS",
+            "NIC",
+            "PAK",
+            "PER",
+            "SGP",
+            "THA",
+            "TWN",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "CHE",
+            "CZE",
+            "DEU",
+            "ESP",
+            "FRA",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "CAN",
+            "DOM"
+          ],
+          [
+            "NLD",
+            "TGO"
+          ],
+          [
+            "RUS",
+            "TJK"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "ARG"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "ECU"
+          ],
+          [
+            "GRC"
+          ],
+          [
+            "HND"
+          ],
+          [
+            "ISR"
+          ],
+          [
+            "JOR"
+          ],
+          [
+            "KAZ"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "MDG"
+          ],
+          [
+            "MRT"
+          ],
+          [
+            "NGA"
+          ],
+          [
+            "PHL"
+          ],
+          [
+            "SDN"
+          ],
+          [
+            "SVK"
+          ],
+          [
+            "TZA"
+          ],
+          [
+            "UKR"
+          ]
+        ]
+      },
+      "2016": {
+        "nodes": 77,
+        "directed_edges": 276,
+        "edges": 236,
+        "communities": 6,
+        "sizes": [
+          46,
+          25,
+          2,
+          2,
+          1,
+          1
+        ],
+        "modularity": 0.267,
+        "mean_conductance": 0.6683,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "ISR",
+            "JOR",
+            "JPN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MDG",
+            "MEX",
+            "MLI",
+            "MRT",
+            "MUS",
+            "MYS",
+            "NGA",
+            "NIC",
+            "PAK",
+            "PER",
+            "PHL",
+            "SDN",
+            "SGP",
+            "THA",
+            "TWN",
+            "TZA",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BFA",
+            "BGR",
+            "CHE",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "HUN",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "SVK",
+            "SYR",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR",
+            "UKR"
+          ],
+          [
+            "NLD",
+            "TGO"
+          ],
+          [
+            "RUS",
+            "UZB"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "CAN"
+          ]
+        ]
+      },
+      "2017": {
+        "nodes": 78,
+        "directed_edges": 291,
+        "edges": 253,
+        "communities": 4,
+        "sizes": [
+          34,
+          23,
+          18,
+          3
+        ],
+        "modularity": 0.277,
+        "mean_conductance": 0.452,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "ECU",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MYS",
+            "NIC",
+            "NLD",
+            "PAK",
+            "PER",
+            "TGO",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "CHE",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "IRN",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "SVK",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR",
+            "UKR"
+          ],
+          [
+            "ARG",
+            "CHL",
+            "CHN",
+            "ISR",
+            "JOR",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "MDG",
+            "MRT",
+            "MUS",
+            "NGA",
+            "PHL",
+            "SDN",
+            "SGP",
+            "SYR",
+            "TZA",
+            "ZAF"
+          ],
+          [
+            "GEO",
+            "RUS",
+            "UZB"
+          ]
+        ]
+      },
+      "2018": {
+        "nodes": 78,
+        "directed_edges": 298,
+        "edges": 257,
+        "communities": 27,
+        "sizes": [
+          47,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.031,
+        "mean_conductance": 0.9414,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "GTM",
+            "HKG",
+            "IDN",
+            "IND",
+            "ITA",
+            "JPN",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MAR",
+            "MUS",
+            "MYS",
+            "NLD",
+            "PAK",
+            "PER",
+            "PHL",
+            "POL",
+            "PRT",
+            "ROU",
+            "SDN",
+            "SGP",
+            "TGO",
+            "THA",
+            "TUN",
+            "TUR",
+            "TWN",
+            "TZA",
+            "USA",
+            "UZB",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "MLI"
+          ],
+          [
+            "BEL",
+            "CHE"
+          ],
+          [
+            "IRN",
+            "TJK"
+          ],
+          [
+            "MEX",
+            "NIC"
+          ],
+          [
+            "RUS",
+            "TKM"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "BGR"
+          ],
+          [
+            "CAN"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CZE"
+          ],
+          [
+            "DOM"
+          ],
+          [
+            "ECU"
+          ],
+          [
+            "HND"
+          ],
+          [
+            "JOR"
+          ],
+          [
+            "KAZ"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "MDG"
+          ],
+          [
+            "MRT"
+          ],
+          [
+            "NGA"
+          ],
+          [
+            "SVK"
+          ],
+          [
+            "SVN"
+          ],
+          [
+            "SYR"
+          ],
+          [
+            "UKR"
+          ],
+          [
+            "YEM"
+          ],
+          [
+            "ZAF"
+          ]
+        ]
+      },
+      "2019": {
+        "nodes": 75,
+        "directed_edges": 288,
+        "edges": 244,
+        "communities": 25,
+        "sizes": [
+          41,
+          8,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.1149,
+        "mean_conductance": 0.9173,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "EGY",
+            "GBR",
+            "GRC",
+            "GTM",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MUS",
+            "MYS",
+            "NGA",
+            "NIC",
+            "NLD",
+            "PAK",
+            "PER",
+            "PHL",
+            "POL",
+            "SDN",
+            "TGO",
+            "THA",
+            "TUR",
+            "TWN",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "DEU",
+            "ESP",
+            "FRA",
+            "ITA",
+            "MAR",
+            "PRT",
+            "TUN"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ],
+          [
+            "IRN",
+            "UZB"
+          ],
+          [
+            "RUS",
+            "TKM"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "BEL"
+          ],
+          [
+            "BGR"
+          ],
+          [
+            "CAN"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CZE"
+          ],
+          [
+            "HND"
+          ],
+          [
+            "JOR"
+          ],
+          [
+            "KAZ"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "MDG"
+          ],
+          [
+            "MRT"
+          ],
+          [
+            "ROU"
+          ],
+          [
+            "SGP"
+          ],
+          [
+            "SVN"
+          ],
+          [
+            "SYR"
+          ],
+          [
+            "TJK"
+          ],
+          [
+            "TZA"
+          ],
+          [
+            "YEM"
+          ]
+        ]
+      }
+    },
+    "events": [
+      {
+        "from": 2010,
+        "to": 2011,
+        "counts": {
+          "continuation": 1,
+          "split": 1,
+          "death": 1,
+          "birth": 36
+        },
+        "accepted_edges": 3,
+        "details": [
+          {
+            "type": "split",
+            "source_sizes": [
+              23
+            ],
+            "target_sizes": [
+              14,
+              2
+            ],
+            "flow": 16
+          }
+        ]
+      },
+      {
+        "from": 2011,
+        "to": 2012,
+        "counts": {
+          "split": 1,
+          "merge": 1,
+          "death": 36,
+          "birth": 25
+        },
+        "accepted_edges": 4,
+        "details": [
+          {
+            "type": "split",
+            "source_sizes": [
+              27
+            ],
+            "target_sizes": [
+              29,
+              2
+            ],
+            "flow": 23
+          },
+          {
+            "type": "merge",
+            "source_sizes": [
+              14,
+              2
+            ],
+            "target_sizes": [
+              17
+            ],
+            "flow": 14
+          }
+        ]
+      },
+      {
+        "from": 2012,
+        "to": 2013,
+        "counts": {
+          "continuation": 2,
+          "split": 1,
+          "death": 25,
+          "birth": 41
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "split",
+            "source_sizes": [
+              17
+            ],
+            "target_sizes": [
+              4,
+              3,
+              2
+            ],
+            "flow": 9
+          }
+        ]
+      },
+      {
+        "from": 2013,
+        "to": 2014,
+        "counts": {
+          "complex": 1,
+          "death": 42,
+          "birth": 26
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              27,
+              4,
+              3,
+              2
+            ],
+            "target_sizes": [
+              32,
+              17
+            ],
+            "flow": 35
+          }
+        ]
+      },
+      {
+        "from": 2014,
+        "to": 2015,
+        "counts": {
+          "merge": 1,
+          "continuation": 2,
+          "death": 24,
+          "birth": 21
+        },
+        "accepted_edges": 4,
+        "details": [
+          {
+            "type": "merge",
+            "source_sizes": [
+              32,
+              2
+            ],
+            "target_sizes": [
+              35
+            ],
+            "flow": 29
+          }
+        ]
+      },
+      {
+        "from": 2015,
+        "to": 2016,
+        "counts": {
+          "complex": 1,
+          "death": 21,
+          "continuation": 1,
+          "birth": 3
+        },
+        "accepted_edges": 4,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              35,
+              16
+            ],
+            "target_sizes": [
+              46,
+              25
+            ],
+            "flow": 50
+          }
+        ]
+      },
+      {
+        "from": 2016,
+        "to": 2017,
+        "counts": {
+          "complex": 1,
+          "continuation": 2,
+          "death": 2
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              46,
+              2
+            ],
+            "target_sizes": [
+              34,
+              18
+            ],
+            "flow": 47
+          }
+        ]
+      },
+      {
+        "from": 2017,
+        "to": 2018,
+        "counts": {
+          "complex": 1,
+          "death": 1,
+          "birth": 23
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              34,
+              23,
+              18
+            ],
+            "target_sizes": [
+              47,
+              2,
+              2,
+              2
+            ],
+            "flow": 52
+          }
+        ]
+      },
+      {
+        "from": 2018,
+        "to": 2019,
+        "counts": {
+          "complex": 1,
+          "death": 24,
+          "continuation": 1,
+          "birth": 22
+        },
+        "accepted_edges": 4,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              47,
+              2
+            ],
+            "target_sizes": [
+              41,
+              8
+            ],
+            "flow": 44
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "country_count": 100,
+    "threshold_usd": 40000000,
+    "selected_countries": [
+      "AFG",
+      "ARE",
+      "ARG",
+      "AUS",
+      "AUT",
+      "BEL",
+      "BEN",
+      "BFA",
+      "BGD",
+      "BGR",
+      "BHR",
+      "BLR",
+      "BRA",
+      "CAN",
+      "CHE",
+      "CHL",
+      "CHN",
+      "CIV",
+      "CMR",
+      "COL",
+      "CZE",
+      "DEU",
+      "DJI",
+      "DOM",
+      "DZA",
+      "ECU",
+      "EGY",
+      "ESP",
+      "EST",
+      "FIN",
+      "FRA",
+      "GBR",
+      "GEO",
+      "GRC",
+      "GTM",
+      "HKG",
+      "HND",
+      "HUN",
+      "IDN",
+      "IND",
+      "IRN",
+      "IRQ",
+      "ISR",
+      "ITA",
+      "JOR",
+      "JPN",
+      "KAZ",
+      "KEN",
+      "KGZ",
+      "KHM",
+      "KOR",
+      "KWT",
+      "LBN",
+      "LKA",
+      "LSO",
+      "LTU",
+      "LVA",
+      "MAR",
+      "MDG",
+      "MEX",
+      "MLI",
+      "MRT",
+      "MUS",
+      "MYS",
+      "NGA",
+      "NIC",
+      "NLD",
+      "NZL",
+      "OMN",
+      "PAK",
+      "PER",
+      "PHL",
+      "POL",
+      "PRT",
+      "PRY",
+      "QAT",
+      "ROU",
+      "RUS",
+      "SAU",
+      "SDN",
+      "SGP",
+      "SSD",
+      "SVK",
+      "SVN",
+      "SYR",
+      "TGO",
+      "THA",
+      "TJK",
+      "TKM",
+      "TUN",
+      "TUR",
+      "TWN",
+      "TZA",
+      "UGA",
+      "UKR",
+      "USA",
+      "UZB",
+      "VNM",
+      "YEM",
+      "ZAF"
+    ],
+    "by_year": {
+      "2010": {
+        "nodes": 70,
+        "directed_edges": 222,
+        "edges": 188,
+        "communities": 3,
+        "sizes": [
+          44,
+          22,
+          4
+        ],
+        "modularity": 0.3105,
+        "mean_conductance": 0.337,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "ISR",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MUS",
+            "MYS",
+            "NGA",
+            "NIC",
+            "NLD",
+            "PAK",
+            "PER",
+            "PHL",
+            "SGP",
+            "TGO",
+            "THA",
+            "TWN",
+            "TZA",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BFA",
+            "BGR",
+            "CHE",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "SVK",
+            "SYR",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "IRN",
+            "RUS",
+            "TJK",
+            "UZB"
+          ]
+        ]
+      },
+      "2011": {
+        "nodes": 71,
+        "directed_edges": 259,
+        "edges": 216,
+        "communities": 3,
+        "sizes": [
+          50,
+          19,
+          2
+        ],
+        "modularity": 0.2358,
+        "mean_conductance": 0.4161,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "ECU",
+            "EGY",
+            "GBR",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MRT",
+            "MUS",
+            "MYS",
+            "NGA",
+            "NIC",
+            "PAK",
+            "PER",
+            "PHL",
+            "PRT",
+            "RUS",
+            "SGP",
+            "TGO",
+            "THA",
+            "TJK",
+            "TWN",
+            "TZA",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "BHR",
+            "CHE",
+            "CZE",
+            "DEU",
+            "ESP",
+            "FRA",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "ROU",
+            "SVK",
+            "SYR",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BEN",
+            "NLD"
+          ]
+        ]
+      },
+      "2012": {
+        "nodes": 71,
+        "directed_edges": 237,
+        "edges": 204,
+        "communities": 6,
+        "sizes": [
+          43,
+          19,
+          3,
+          2,
+          2,
+          2
+        ],
+        "modularity": 0.2671,
+        "mean_conductance": 0.4631,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "ARG",
+            "AUS",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "EGY",
+            "GRC",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MRT",
+            "MUS",
+            "MYS",
+            "NIC",
+            "PAK",
+            "PHL",
+            "SGP",
+            "TGO",
+            "THA",
+            "TWN",
+            "TZA",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "CZE",
+            "DEU",
+            "ESP",
+            "FRA",
+            "GBR",
+            "ITA",
+            "MAR",
+            "NGA",
+            "POL",
+            "PRT",
+            "ROU",
+            "SVK",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "KAZ",
+            "RUS",
+            "UZB"
+          ],
+          [
+            "BEN",
+            "NLD"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ],
+          [
+            "ECU",
+            "PER"
+          ]
+        ]
+      },
+      "2013": {
+        "nodes": 74,
+        "directed_edges": 251,
+        "edges": 217,
+        "communities": 4,
+        "sizes": [
+          29,
+          23,
+          19,
+          3
+        ],
+        "modularity": 0.3186,
+        "mean_conductance": 0.3826,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "AUS",
+            "BGD",
+            "BRA",
+            "CAN",
+            "COL",
+            "DOM",
+            "ECU",
+            "GBR",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MYS",
+            "PAK",
+            "PER",
+            "THA",
+            "TWN",
+            "UKR",
+            "USA",
+            "UZB",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "CHE",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GRC",
+            "ITA",
+            "MAR",
+            "MLI",
+            "NGA",
+            "POL",
+            "PRT",
+            "ROU",
+            "SVK",
+            "SYR",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "ARG",
+            "BEN",
+            "BFA",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MRT",
+            "MUS",
+            "NIC",
+            "NLD",
+            "PHL",
+            "SGP",
+            "TGO",
+            "TZA",
+            "ZAF"
+          ],
+          [
+            "EST",
+            "KAZ",
+            "RUS"
+          ]
+        ]
+      },
+      "2014": {
+        "nodes": 72,
+        "directed_edges": 235,
+        "edges": 203,
+        "communities": 24,
+        "sizes": [
+          37,
+          6,
+          3,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.1062,
+        "mean_conductance": 0.8719,
+        "groups": [
+          [
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BGR",
+            "BRA",
+            "CHN",
+            "CIV",
+            "COL",
+            "EGY",
+            "ESP",
+            "GTM",
+            "HKG",
+            "IDN",
+            "IND",
+            "ITA",
+            "JPN",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MAR",
+            "MEX",
+            "PAK",
+            "PER",
+            "POL",
+            "PRT",
+            "ROU",
+            "RUS",
+            "TGO",
+            "THA",
+            "TJK",
+            "TUR",
+            "TWN",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BHR",
+            "CZE",
+            "DEU",
+            "MLI",
+            "SVK"
+          ],
+          [
+            "BEL",
+            "FRA",
+            "TUN"
+          ],
+          [
+            "GBR",
+            "MYS",
+            "NGA"
+          ],
+          [
+            "ARE",
+            "IRN"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ],
+          [
+            "CAN",
+            "DOM"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CMR"
+          ],
+          [
+            "GRC"
+          ],
+          [
+            "HND"
+          ],
+          [
+            "KAZ"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "MRT"
+          ],
+          [
+            "MUS"
+          ],
+          [
+            "NIC"
+          ],
+          [
+            "NLD"
+          ],
+          [
+            "PHL"
+          ],
+          [
+            "SGP"
+          ],
+          [
+            "SYR"
+          ],
+          [
+            "TKM"
+          ],
+          [
+            "TZA"
+          ]
+        ]
+      },
+      "2015": {
+        "nodes": 68,
+        "directed_edges": 209,
+        "edges": 183,
+        "communities": 3,
+        "sizes": [
+          49,
+          17,
+          2
+        ],
+        "modularity": 0.2355,
+        "mean_conductance": 0.3073,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHL",
+            "CHN",
+            "CMR",
+            "COL",
+            "DOM",
+            "GBR",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MRT",
+            "MUS",
+            "MYS",
+            "NGA",
+            "NIC",
+            "NLD",
+            "PAK",
+            "PER",
+            "PHL",
+            "RUS",
+            "SDN",
+            "SGP",
+            "TGO",
+            "THA",
+            "TWN",
+            "TZA",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ]
+        ]
+      },
+      "2016": {
+        "nodes": 71,
+        "directed_edges": 206,
+        "edges": 181,
+        "communities": 5,
+        "sizes": [
+          21,
+          20,
+          19,
+          9,
+          2
+        ],
+        "modularity": 0.3423,
+        "mean_conductance": 0.3109,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "BEN",
+            "CHL",
+            "CHN",
+            "IRN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MDG",
+            "MRT",
+            "MUS",
+            "NGA",
+            "PHL",
+            "RUS",
+            "SGP",
+            "TGO",
+            "TZA",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "AFG",
+            "AUS",
+            "BGD",
+            "BRA",
+            "CIV",
+            "CMR",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MLI",
+            "MYS",
+            "NLD",
+            "PAK",
+            "SDN",
+            "THA",
+            "TWN",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "CAN",
+            "COL",
+            "DOM",
+            "GTM",
+            "HND",
+            "MEX",
+            "NIC",
+            "PER",
+            "USA"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ]
+        ]
+      },
+      "2017": {
+        "nodes": 71,
+        "directed_edges": 215,
+        "edges": 189,
+        "communities": 5,
+        "sizes": [
+          23,
+          20,
+          19,
+          7,
+          2
+        ],
+        "modularity": 0.3266,
+        "mean_conductance": 0.4535,
+        "groups": [
+          [
+            "AFG",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CHE",
+            "CIV",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MLI",
+            "MYS",
+            "NLD",
+            "PAK",
+            "SDN",
+            "THA",
+            "TWN",
+            "VNM"
+          ],
+          [
+            "ARE",
+            "CHL",
+            "CHN",
+            "CMR",
+            "IRN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MDG",
+            "MRT",
+            "MUS",
+            "NGA",
+            "PHL",
+            "RUS",
+            "SGP",
+            "TGO",
+            "TZA",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "BGR",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "CAN",
+            "COL",
+            "DOM",
+            "GTM",
+            "HND",
+            "PER",
+            "USA"
+          ],
+          [
+            "MEX",
+            "NIC"
+          ]
+        ]
+      },
+      "2018": {
+        "nodes": 71,
+        "directed_edges": 214,
+        "edges": 189,
+        "communities": 5,
+        "sizes": [
+          23,
+          20,
+          15,
+          11,
+          2
+        ],
+        "modularity": 0.3004,
+        "mean_conductance": 0.4402,
+        "groups": [
+          [
+            "AUS",
+            "CAN",
+            "COL",
+            "DOM",
+            "EGY",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "NIC",
+            "NLD",
+            "PAK",
+            "PER",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "ARE",
+            "CHL",
+            "CHN",
+            "IRN",
+            "JOR",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "MDG",
+            "MRT",
+            "MUS",
+            "NGA",
+            "PHL",
+            "RUS",
+            "SDN",
+            "TGO",
+            "TJK",
+            "TZA",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BGR",
+            "CZE",
+            "DEU",
+            "ESP",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "ARG",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CHE",
+            "CIV",
+            "CMR",
+            "MLI",
+            "MYS",
+            "SGP"
+          ],
+          [
+            "BEL",
+            "FRA"
+          ]
+        ]
+      },
+      "2019": {
+        "nodes": 72,
+        "directed_edges": 204,
+        "edges": 179,
+        "communities": 6,
+        "sizes": [
+          30,
+          20,
+          16,
+          2,
+          2,
+          2
+        ],
+        "modularity": 0.2921,
+        "mean_conductance": 0.3693,
+        "groups": [
+          [
+            "AFG",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CIV",
+            "COL",
+            "DOM",
+            "GRC",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MYS",
+            "NIC",
+            "NLD",
+            "PAK",
+            "PER",
+            "SGP",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "ARE",
+            "CHN",
+            "CMR",
+            "GTM",
+            "IRN",
+            "JOR",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "MDG",
+            "MRT",
+            "MUS",
+            "PHL",
+            "RUS",
+            "SDN",
+            "TGO",
+            "TZA",
+            "UZB",
+            "YEM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BGR",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "ITA",
+            "MAR",
+            "MLI",
+            "POL",
+            "PRT",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BEL",
+            "FRA"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ],
+          [
+            "GBR",
+            "NGA"
+          ]
+        ]
+      }
+    },
+    "events": [
+      {
+        "from": 2010,
+        "to": 2011,
+        "counts": {
+          "complex": 1
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              44,
+              22,
+              4
+            ],
+            "target_sizes": [
+              50,
+              19,
+              2
+            ],
+            "flow": 68
+          }
+        ]
+      },
+      {
+        "from": 2011,
+        "to": 2012,
+        "counts": {
+          "complex": 1,
+          "continuation": 1,
+          "birth": 1
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              50,
+              19
+            ],
+            "target_sizes": [
+              43,
+              19,
+              3,
+              2
+            ],
+            "flow": 64
+          }
+        ]
+      },
+      {
+        "from": 2012,
+        "to": 2013,
+        "counts": {
+          "complex": 1,
+          "continuation": 1,
+          "death": 1
+        },
+        "accepted_edges": 7,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              43,
+              19,
+              2,
+              2
+            ],
+            "target_sizes": [
+              29,
+              23,
+              19
+            ],
+            "flow": 65
+          }
+        ]
+      },
+      {
+        "from": 2013,
+        "to": 2014,
+        "counts": {
+          "complex": 1,
+          "death": 1,
+          "birth": 18
+        },
+        "accepted_edges": 8,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              29,
+              23,
+              19
+            ],
+            "target_sizes": [
+              37,
+              6,
+              3,
+              3,
+              2,
+              2
+            ],
+            "flow": 50
+          }
+        ]
+      },
+      {
+        "from": 2014,
+        "to": 2015,
+        "counts": {
+          "complex": 1,
+          "continuation": 1,
+          "death": 17
+        },
+        "accepted_edges": 8,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              37,
+              6,
+              3,
+              3,
+              2,
+              2
+            ],
+            "target_sizes": [
+              49,
+              17
+            ],
+            "flow": 48
+          }
+        ]
+      },
+      {
+        "from": 2015,
+        "to": 2016,
+        "counts": {
+          "split": 1,
+          "continuation": 2
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "split",
+            "source_sizes": [
+              49
+            ],
+            "target_sizes": [
+              21,
+              20,
+              9
+            ],
+            "flow": 48
+          }
+        ]
+      },
+      {
+        "from": 2016,
+        "to": 2017,
+        "counts": {
+          "continuation": 2,
+          "merge": 1,
+          "split": 1
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "merge",
+            "source_sizes": [
+              20,
+              2
+            ],
+            "target_sizes": [
+              23
+            ],
+            "flow": 21
+          },
+          {
+            "type": "split",
+            "source_sizes": [
+              9
+            ],
+            "target_sizes": [
+              7,
+              2
+            ],
+            "flow": 9
+          }
+        ]
+      },
+      {
+        "from": 2017,
+        "to": 2018,
+        "counts": {
+          "complex": 1,
+          "split": 1
+        },
+        "accepted_edges": 8,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              23,
+              20,
+              7,
+              2
+            ],
+            "target_sizes": [
+              23,
+              20,
+              11
+            ],
+            "flow": 49
+          },
+          {
+            "type": "split",
+            "source_sizes": [
+              19
+            ],
+            "target_sizes": [
+              15,
+              2
+            ],
+            "flow": 17
+          }
+        ]
+      },
+      {
+        "from": 2018,
+        "to": 2019,
+        "counts": {
+          "complex": 1,
+          "continuation": 3,
+          "birth": 1
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              23,
+              11
+            ],
+            "target_sizes": [
+              30,
+              2
+            ],
+            "flow": 30
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "country_count": 100,
+    "threshold_usd": 50000000,
+    "selected_countries": [
+      "AFG",
+      "ARE",
+      "ARG",
+      "AUS",
+      "AUT",
+      "BEL",
+      "BEN",
+      "BFA",
+      "BGD",
+      "BGR",
+      "BHR",
+      "BLR",
+      "BRA",
+      "CAN",
+      "CHE",
+      "CHL",
+      "CHN",
+      "CIV",
+      "CMR",
+      "COL",
+      "CZE",
+      "DEU",
+      "DJI",
+      "DOM",
+      "DZA",
+      "ECU",
+      "EGY",
+      "ESP",
+      "EST",
+      "FIN",
+      "FRA",
+      "GBR",
+      "GEO",
+      "GRC",
+      "GTM",
+      "HKG",
+      "HND",
+      "HUN",
+      "IDN",
+      "IND",
+      "IRN",
+      "IRQ",
+      "ISR",
+      "ITA",
+      "JOR",
+      "JPN",
+      "KAZ",
+      "KEN",
+      "KGZ",
+      "KHM",
+      "KOR",
+      "KWT",
+      "LBN",
+      "LKA",
+      "LSO",
+      "LTU",
+      "LVA",
+      "MAR",
+      "MDG",
+      "MEX",
+      "MLI",
+      "MRT",
+      "MUS",
+      "MYS",
+      "NGA",
+      "NIC",
+      "NLD",
+      "NZL",
+      "OMN",
+      "PAK",
+      "PER",
+      "PHL",
+      "POL",
+      "PRT",
+      "PRY",
+      "QAT",
+      "ROU",
+      "RUS",
+      "SAU",
+      "SDN",
+      "SGP",
+      "SSD",
+      "SVK",
+      "SVN",
+      "SYR",
+      "TGO",
+      "THA",
+      "TJK",
+      "TKM",
+      "TUN",
+      "TUR",
+      "TWN",
+      "TZA",
+      "UGA",
+      "UKR",
+      "USA",
+      "UZB",
+      "VNM",
+      "YEM",
+      "ZAF"
+    ],
+    "by_year": {
+      "2010": {
+        "nodes": 60,
+        "directed_edges": 180,
+        "edges": 153,
+        "communities": 3,
+        "sizes": [
+          38,
+          20,
+          2
+        ],
+        "modularity": 0.2911,
+        "mean_conductance": 0.2666,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHN",
+            "CIV",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MYS",
+            "NGA",
+            "PAK",
+            "PER",
+            "PHL",
+            "RUS",
+            "TGO",
+            "THA",
+            "TWN",
+            "TZA",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "CHE",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "SVK",
+            "SYR",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BEL",
+            "BFA"
+          ]
+        ]
+      },
+      "2011": {
+        "nodes": 68,
+        "directed_edges": 222,
+        "edges": 190,
+        "communities": 4,
+        "sizes": [
+          41,
+          15,
+          10,
+          2
+        ],
+        "modularity": 0.2497,
+        "mean_conductance": 0.3798,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHL",
+            "CHN",
+            "CMR",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MUS",
+            "MYS",
+            "NGA",
+            "NIC",
+            "NLD",
+            "PAK",
+            "PER",
+            "PHL",
+            "TGO",
+            "THA",
+            "TJK",
+            "TWN",
+            "TZA",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "BGR",
+            "BHR",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "IRN",
+            "ITA",
+            "MAR",
+            "PRT",
+            "RUS",
+            "SYR",
+            "TKM",
+            "TUR",
+            "UZB"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "CHE",
+            "CZE",
+            "DEU",
+            "FRA",
+            "POL",
+            "ROU",
+            "SVK",
+            "TUN"
+          ],
+          [
+            "BFA",
+            "SGP"
+          ]
+        ]
+      },
+      "2012": {
+        "nodes": 65,
+        "directed_edges": 211,
+        "edges": 181,
+        "communities": 6,
+        "sizes": [
+          50,
+          5,
+          3,
+          3,
+          2,
+          2
+        ],
+        "modularity": 0.1042,
+        "mean_conductance": 0.5139,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "ARG",
+            "AUS",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "ITA",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MAR",
+            "MEX",
+            "MLI",
+            "MUS",
+            "MYS",
+            "PAK",
+            "PER",
+            "PHL",
+            "PRT",
+            "ROU",
+            "SGP",
+            "TGO",
+            "THA",
+            "TKM",
+            "TUR",
+            "TWN",
+            "TZA",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "CZE",
+            "DEU",
+            "NGA",
+            "POL"
+          ],
+          [
+            "BEL",
+            "FRA",
+            "TUN"
+          ],
+          [
+            "KAZ",
+            "RUS",
+            "UZB"
+          ],
+          [
+            "BEN",
+            "NLD"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ]
+        ]
+      },
+      "2013": {
+        "nodes": 69,
+        "directed_edges": 212,
+        "edges": 184,
+        "communities": 3,
+        "sizes": [
+          45,
+          15,
+          9
+        ],
+        "modularity": 0.2359,
+        "mean_conductance": 0.3921,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MLI",
+            "MRT",
+            "MUS",
+            "MYS",
+            "PAK",
+            "PER",
+            "PHL",
+            "PRT",
+            "SGP",
+            "TGO",
+            "THA",
+            "TWN",
+            "TZA",
+            "UKR",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "CZE",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "ITA",
+            "KAZ",
+            "MAR",
+            "ROU",
+            "RUS",
+            "SYR",
+            "TJK",
+            "TKM",
+            "TUR",
+            "UZB"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "CHE",
+            "DEU",
+            "FRA",
+            "NGA",
+            "NLD",
+            "POL",
+            "TUN"
+          ]
+        ]
+      },
+      "2014": {
+        "nodes": 69,
+        "directed_edges": 205,
+        "edges": 180,
+        "communities": 6,
+        "sizes": [
+          23,
+          21,
+          18,
+          3,
+          2,
+          2
+        ],
+        "modularity": 0.3361,
+        "mean_conductance": 0.4214,
+        "groups": [
+          [
+            "AFG",
+            "AUS",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CIV",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MEX",
+            "PAK",
+            "PER",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "ARG",
+            "BEN",
+            "CHL",
+            "CHN",
+            "CMR",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MRT",
+            "MUS",
+            "MYS",
+            "NGA",
+            "PHL",
+            "RUS",
+            "SGP",
+            "TGO",
+            "TJK",
+            "TZA",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "BEL",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "NLD",
+            "POL",
+            "PRT",
+            "ROU",
+            "SYR",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "AUT",
+            "BHR",
+            "MLI"
+          ],
+          [
+            "ARE",
+            "IRN"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ]
+        ]
+      },
+      "2015": {
+        "nodes": 63,
+        "directed_edges": 174,
+        "edges": 154,
+        "communities": 5,
+        "sizes": [
+          43,
+          14,
+          2,
+          2,
+          2
+        ],
+        "modularity": 0.2376,
+        "mean_conductance": 0.3274,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHN",
+            "CMR",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MUS",
+            "MYS",
+            "NGA",
+            "PAK",
+            "PER",
+            "PHL",
+            "RUS",
+            "SDN",
+            "SGP",
+            "TGO",
+            "THA",
+            "TWN",
+            "TZA",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "DEU",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "AUT",
+            "MLI"
+          ],
+          [
+            "BEL",
+            "FRA"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ]
+        ]
+      },
+      "2016": {
+        "nodes": 64,
+        "directed_edges": 172,
+        "edges": 152,
+        "communities": 6,
+        "sizes": [
+          20,
+          19,
+          19,
+          2,
+          2,
+          2
+        ],
+        "modularity": 0.3618,
+        "mean_conductance": 0.3551,
+        "groups": [
+          [
+            "ARG",
+            "AUS",
+            "BGD",
+            "BRA",
+            "CAN",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "MLI",
+            "PER",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "ARE",
+            "BEN",
+            "CHL",
+            "CHN",
+            "IRN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MDG",
+            "MRT",
+            "MUS",
+            "NGA",
+            "PHL",
+            "RUS",
+            "TGO",
+            "TZA",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BGR",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "LKA",
+            "MAR",
+            "PAK",
+            "POL",
+            "PRT",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ],
+          [
+            "CIV",
+            "MYS"
+          ],
+          [
+            "MEX",
+            "NIC"
+          ]
+        ]
+      },
+      "2017": {
+        "nodes": 65,
+        "directed_edges": 184,
+        "edges": 162,
+        "communities": 3,
+        "sizes": [
+          46,
+          17,
+          2
+        ],
+        "modularity": 0.2201,
+        "mean_conductance": 0.3866,
+        "groups": [
+          [
+            "ARE",
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CHE",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MDG",
+            "MEX",
+            "MLI",
+            "MUS",
+            "MYS",
+            "NGA",
+            "NLD",
+            "PAK",
+            "PER",
+            "PHL",
+            "RUS",
+            "SDN",
+            "SGP",
+            "TGO",
+            "THA",
+            "TWN",
+            "TZA",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "IRN",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BEL",
+            "FRA"
+          ]
+        ]
+      },
+      "2018": {
+        "nodes": 66,
+        "directed_edges": 181,
+        "edges": 159,
+        "communities": 5,
+        "sizes": [
+          19,
+          18,
+          17,
+          9,
+          3
+        ],
+        "modularity": 0.332,
+        "mean_conductance": 0.4244,
+        "groups": [
+          [
+            "ARE",
+            "CHN",
+            "CMR",
+            "IRN",
+            "JOR",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MDG",
+            "MRT",
+            "NGA",
+            "PHL",
+            "RUS",
+            "TGO",
+            "TJK",
+            "TZA",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "BRA",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "MEX",
+            "MUS",
+            "MYS",
+            "NIC",
+            "PER",
+            "THA",
+            "TWN",
+            "USA"
+          ],
+          [
+            "AUT",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "ITA",
+            "LKA",
+            "MAR",
+            "NLD",
+            "PAK",
+            "POL",
+            "PRT",
+            "ROU",
+            "TKM",
+            "TUR"
+          ],
+          [
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "CHE",
+            "CIV",
+            "MLI",
+            "SGP",
+            "VNM"
+          ],
+          [
+            "BEL",
+            "FRA",
+            "TUN"
+          ]
+        ]
+      },
+      "2019": {
+        "nodes": 61,
+        "directed_edges": 165,
+        "edges": 144,
+        "communities": 5,
+        "sizes": [
+          25,
+          16,
+          9,
+          8,
+          3
+        ],
+        "modularity": 0.2717,
+        "mean_conductance": 0.448,
+        "groups": [
+          [
+            "AFG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CIV",
+            "CMR",
+            "EGY",
+            "ESP",
+            "GRC",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MAR",
+            "MYS",
+            "PAK",
+            "PRT",
+            "SDN",
+            "TJK",
+            "TKM",
+            "TUR",
+            "VNM"
+          ],
+          [
+            "ARE",
+            "CHN",
+            "JOR",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MDG",
+            "MRT",
+            "NGA",
+            "PHL",
+            "TGO",
+            "TWN",
+            "TZA",
+            "YEM",
+            "ZAF"
+          ],
+          [
+            "COL",
+            "DOM",
+            "GTM",
+            "HND",
+            "MEX",
+            "NIC",
+            "PER",
+            "THA",
+            "USA"
+          ],
+          [
+            "AUT",
+            "DEU",
+            "FRA",
+            "ITA",
+            "MLI",
+            "POL",
+            "ROU",
+            "TUN"
+          ],
+          [
+            "IRN",
+            "RUS",
+            "UZB"
+          ]
+        ]
+      }
+    },
+    "events": [
+      {
+        "from": 2010,
+        "to": 2011,
+        "counts": {
+          "complex": 1,
+          "death": 1,
+          "birth": 1
+        },
+        "accepted_edges": 4,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              38,
+              20
+            ],
+            "target_sizes": [
+              41,
+              15,
+              10
+            ],
+            "flow": 56
+          }
+        ]
+      },
+      {
+        "from": 2011,
+        "to": 2012,
+        "counts": {
+          "complex": 1,
+          "split": 1,
+          "death": 1,
+          "birth": 1
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              41,
+              15
+            ],
+            "target_sizes": [
+              50,
+              3,
+              2
+            ],
+            "flow": 50
+          },
+          {
+            "type": "split",
+            "source_sizes": [
+              10
+            ],
+            "target_sizes": [
+              5,
+              3
+            ],
+            "flow": 7
+          }
+        ]
+      },
+      {
+        "from": 2012,
+        "to": 2013,
+        "counts": {
+          "complex": 1,
+          "merge": 1,
+          "death": 2
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              50,
+              3
+            ],
+            "target_sizes": [
+              45,
+              15
+            ],
+            "flow": 53
+          },
+          {
+            "type": "merge",
+            "source_sizes": [
+              5,
+              3
+            ],
+            "target_sizes": [
+              9
+            ],
+            "flow": 7
+          }
+        ]
+      },
+      {
+        "from": 2013,
+        "to": 2014,
+        "counts": {
+          "complex": 1,
+          "birth": 2
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              45,
+              15,
+              9
+            ],
+            "target_sizes": [
+              23,
+              21,
+              18,
+              2
+            ],
+            "flow": 62
+          }
+        ]
+      },
+      {
+        "from": 2014,
+        "to": 2015,
+        "counts": {
+          "merge": 1,
+          "split": 1,
+          "continuation": 2
+        },
+        "accepted_edges": 7,
+        "details": [
+          {
+            "type": "merge",
+            "source_sizes": [
+              23,
+              21,
+              2
+            ],
+            "target_sizes": [
+              43
+            ],
+            "flow": 42
+          },
+          {
+            "type": "split",
+            "source_sizes": [
+              18
+            ],
+            "target_sizes": [
+              14,
+              2
+            ],
+            "flow": 15
+          }
+        ]
+      },
+      {
+        "from": 2015,
+        "to": 2016,
+        "counts": {
+          "complex": 1,
+          "death": 2,
+          "continuation": 1,
+          "birth": 2
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              43,
+              14
+            ],
+            "target_sizes": [
+              20,
+              19,
+              19
+            ],
+            "flow": 51
+          }
+        ]
+      },
+      {
+        "from": 2016,
+        "to": 2017,
+        "counts": {
+          "complex": 1,
+          "death": 1,
+          "birth": 1
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              20,
+              19,
+              19,
+              2,
+              2
+            ],
+            "target_sizes": [
+              46,
+              17
+            ],
+            "flow": 56
+          }
+        ]
+      },
+      {
+        "from": 2017,
+        "to": 2018,
+        "counts": {
+          "complex": 1,
+          "continuation": 1
+        },
+        "accepted_edges": 7,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              46,
+              17
+            ],
+            "target_sizes": [
+              19,
+              18,
+              17,
+              9
+            ],
+            "flow": 60
+          }
+        ]
+      },
+      {
+        "from": 2018,
+        "to": 2019,
+        "counts": {
+          "complex": 1
+        },
+        "accepted_edges": 9,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              19,
+              18,
+              17,
+              9,
+              3
+            ],
+            "target_sizes": [
+              25,
+              16,
+              9,
+              8,
+              3
+            ],
+            "flow": 56
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "country_count": 100,
+    "threshold_usd": 60000000,
+    "selected_countries": [
+      "AFG",
+      "ARE",
+      "ARG",
+      "AUS",
+      "AUT",
+      "BEL",
+      "BEN",
+      "BFA",
+      "BGD",
+      "BGR",
+      "BHR",
+      "BLR",
+      "BRA",
+      "CAN",
+      "CHE",
+      "CHL",
+      "CHN",
+      "CIV",
+      "CMR",
+      "COL",
+      "CZE",
+      "DEU",
+      "DJI",
+      "DOM",
+      "DZA",
+      "ECU",
+      "EGY",
+      "ESP",
+      "EST",
+      "FIN",
+      "FRA",
+      "GBR",
+      "GEO",
+      "GRC",
+      "GTM",
+      "HKG",
+      "HND",
+      "HUN",
+      "IDN",
+      "IND",
+      "IRN",
+      "IRQ",
+      "ISR",
+      "ITA",
+      "JOR",
+      "JPN",
+      "KAZ",
+      "KEN",
+      "KGZ",
+      "KHM",
+      "KOR",
+      "KWT",
+      "LBN",
+      "LKA",
+      "LSO",
+      "LTU",
+      "LVA",
+      "MAR",
+      "MDG",
+      "MEX",
+      "MLI",
+      "MRT",
+      "MUS",
+      "MYS",
+      "NGA",
+      "NIC",
+      "NLD",
+      "NZL",
+      "OMN",
+      "PAK",
+      "PER",
+      "PHL",
+      "POL",
+      "PRT",
+      "PRY",
+      "QAT",
+      "ROU",
+      "RUS",
+      "SAU",
+      "SDN",
+      "SGP",
+      "SSD",
+      "SVK",
+      "SVN",
+      "SYR",
+      "TGO",
+      "THA",
+      "TJK",
+      "TKM",
+      "TUN",
+      "TUR",
+      "TWN",
+      "TZA",
+      "UGA",
+      "UKR",
+      "USA",
+      "UZB",
+      "VNM",
+      "YEM",
+      "ZAF"
+    ],
+    "by_year": {
+      "2010": {
+        "nodes": 55,
+        "directed_edges": 151,
+        "edges": 132,
+        "communities": 2,
+        "sizes": [
+          38,
+          17
+        ],
+        "modularity": 0.2755,
+        "mean_conductance": 0.2405,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CAN",
+            "CHN",
+            "CIV",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MYS",
+            "NGA",
+            "PAK",
+            "PER",
+            "PHL",
+            "PRT",
+            "RUS",
+            "TGO",
+            "THA",
+            "TWN",
+            "TZA",
+            "USA",
+            "UZB",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "CHE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "ROU",
+            "SYR",
+            "TKM",
+            "TUN",
+            "TUR"
+          ]
+        ]
+      },
+      "2011": {
+        "nodes": 60,
+        "directed_edges": 197,
+        "edges": 170,
+        "communities": 30,
+        "sizes": [
+          18,
+          8,
+          6,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.1477,
+        "mean_conductance": 0.9417,
+        "groups": [
+          [
+            "AUS",
+            "BGD",
+            "BRA",
+            "CHN",
+            "COL",
+            "EGY",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MYS",
+            "PAK",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "CHE",
+            "CZE",
+            "DEU",
+            "FRA",
+            "POL",
+            "TUN"
+          ],
+          [
+            "ESP",
+            "ITA",
+            "MAR",
+            "PRT",
+            "ROU",
+            "TUR"
+          ],
+          [
+            "RUS",
+            "UZB"
+          ],
+          [
+            "ARE"
+          ],
+          [
+            "ARG"
+          ],
+          [
+            "BEN"
+          ],
+          [
+            "BFA"
+          ],
+          [
+            "CAN"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CMR"
+          ],
+          [
+            "DOM"
+          ],
+          [
+            "GBR"
+          ],
+          [
+            "GRC"
+          ],
+          [
+            "GTM"
+          ],
+          [
+            "HND"
+          ],
+          [
+            "IRN"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "KHM"
+          ],
+          [
+            "MEX"
+          ],
+          [
+            "MLI"
+          ],
+          [
+            "NGA"
+          ],
+          [
+            "PER"
+          ],
+          [
+            "PHL"
+          ],
+          [
+            "TGO"
+          ],
+          [
+            "TJK"
+          ],
+          [
+            "TKM"
+          ],
+          [
+            "TZA"
+          ],
+          [
+            "ZAF"
+          ]
+        ]
+      },
+      "2012": {
+        "nodes": 61,
+        "directed_edges": 180,
+        "edges": 157,
+        "communities": 8,
+        "sizes": [
+          16,
+          14,
+          11,
+          8,
+          7,
+          3,
+          1,
+          1
+        ],
+        "modularity": 0.3115,
+        "mean_conductance": 0.6015,
+        "groups": [
+          [
+            "ARE",
+            "BEN",
+            "CHL",
+            "CHN",
+            "CIV",
+            "CMR",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MEX",
+            "MLI",
+            "PHL",
+            "SGP",
+            "TGO",
+            "TZA",
+            "ZAF"
+          ],
+          [
+            "AUS",
+            "BGD",
+            "BRA",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MYS",
+            "PAK",
+            "THA",
+            "TWN",
+            "VNM"
+          ],
+          [
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "PRT",
+            "ROU",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "CHE",
+            "CZE",
+            "DEU",
+            "FRA",
+            "NGA",
+            "POL"
+          ],
+          [
+            "CAN",
+            "COL",
+            "DOM",
+            "GTM",
+            "HND",
+            "PER",
+            "USA"
+          ],
+          [
+            "KAZ",
+            "RUS",
+            "UZB"
+          ],
+          [
+            "ARG"
+          ],
+          [
+            "IRN"
+          ]
+        ]
+      },
+      "2013": {
+        "nodes": 62,
+        "directed_edges": 182,
+        "edges": 158,
+        "communities": 4,
+        "sizes": [
+          23,
+          20,
+          16,
+          3
+        ],
+        "modularity": 0.317,
+        "mean_conductance": 0.4166,
+        "groups": [
+          [
+            "AFG",
+            "ARG",
+            "AUS",
+            "BGD",
+            "BRA",
+            "CAN",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MYS",
+            "PAK",
+            "PER",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "CHE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "ROU",
+            "RUS",
+            "SYR",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BEN",
+            "BFA",
+            "CHN",
+            "CMR",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MEX",
+            "MLI",
+            "MUS",
+            "NGA",
+            "PHL",
+            "SGP",
+            "TGO",
+            "TZA",
+            "ZAF"
+          ],
+          [
+            "ARE",
+            "IRN",
+            "UZB"
+          ]
+        ]
+      },
+      "2014": {
+        "nodes": 62,
+        "directed_edges": 169,
+        "edges": 149,
+        "communities": 8,
+        "sizes": [
+          18,
+          15,
+          13,
+          7,
+          3,
+          2,
+          2,
+          2
+        ],
+        "modularity": 0.344,
+        "mean_conductance": 0.3761,
+        "groups": [
+          [
+            "BEN",
+            "CHN",
+            "CMR",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MEX",
+            "MRT",
+            "MUS",
+            "MYS",
+            "NGA",
+            "PHL",
+            "RUS",
+            "TGO",
+            "TJK",
+            "TZA",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "DEU",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "PAK",
+            "POL",
+            "PRT",
+            "ROU",
+            "SYR",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "AUS",
+            "BGD",
+            "BRA",
+            "CIV",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "THA",
+            "TWN",
+            "VNM"
+          ],
+          [
+            "CAN",
+            "COL",
+            "DOM",
+            "GTM",
+            "HND",
+            "PER",
+            "USA"
+          ],
+          [
+            "AUT",
+            "BHR",
+            "MLI"
+          ],
+          [
+            "ARE",
+            "IRN"
+          ],
+          [
+            "BEL",
+            "FRA"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ]
+        ]
+      },
+      "2015": {
+        "nodes": 58,
+        "directed_edges": 149,
+        "edges": 129,
+        "communities": 5,
+        "sizes": [
+          22,
+          20,
+          12,
+          2,
+          2
+        ],
+        "modularity": 0.3082,
+        "mean_conductance": 0.2718,
+        "groups": [
+          [
+            "AFG",
+            "BGD",
+            "BRA",
+            "CAN",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MYS",
+            "PAK",
+            "PER",
+            "PRT",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "CHN",
+            "IRN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MEX",
+            "MUS",
+            "NGA",
+            "PHL",
+            "RUS",
+            "SGP",
+            "TGO",
+            "TZA",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "ROU",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "AUT",
+            "MLI"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ]
+        ]
+      },
+      "2016": {
+        "nodes": 54,
+        "directed_edges": 143,
+        "edges": 128,
+        "communities": 4,
+        "sizes": [
+          19,
+          17,
+          16,
+          2
+        ],
+        "modularity": 0.3395,
+        "mean_conductance": 0.2432,
+        "groups": [
+          [
+            "AUS",
+            "BGD",
+            "BRA",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "MLI",
+            "MYS",
+            "PER",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "LKA",
+            "MAR",
+            "PAK",
+            "POL",
+            "PRT",
+            "ROU",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "ARE",
+            "BEN",
+            "CHN",
+            "IRN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MEX",
+            "NGA",
+            "PHL",
+            "RUS",
+            "TGO",
+            "TZA",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ]
+        ]
+      },
+      "2017": {
+        "nodes": 58,
+        "directed_edges": 157,
+        "edges": 138,
+        "communities": 6,
+        "sizes": [
+          18,
+          16,
+          12,
+          7,
+          3,
+          2
+        ],
+        "modularity": 0.3309,
+        "mean_conductance": 0.4969,
+        "groups": [
+          [
+            "AUT",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "LKA",
+            "MAR",
+            "PAK",
+            "POL",
+            "PRT",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "AUS",
+            "BRA",
+            "COL",
+            "DOM",
+            "GTM",
+            "HND",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "MYS",
+            "PER",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "ARE",
+            "CHN",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "MDG",
+            "MEX",
+            "NGA",
+            "PHL",
+            "TGO",
+            "TZA",
+            "ZAF"
+          ],
+          [
+            "BEN",
+            "BFA",
+            "BGD",
+            "CHE",
+            "CMR",
+            "MLI",
+            "SGP"
+          ],
+          [
+            "IRN",
+            "RUS",
+            "UZB"
+          ],
+          [
+            "HKG",
+            "KHM"
+          ]
+        ]
+      },
+      "2018": {
+        "nodes": 57,
+        "directed_edges": 151,
+        "edges": 133,
+        "communities": 4,
+        "sizes": [
+          35,
+          11,
+          8,
+          3
+        ],
+        "modularity": 0.2448,
+        "mean_conductance": 0.4637,
+        "groups": [
+          [
+            "ARE",
+            "AUS",
+            "BEN",
+            "BRA",
+            "CHN",
+            "COL",
+            "DOM",
+            "GTM",
+            "HKG",
+            "HND",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MYS",
+            "NGA",
+            "NIC",
+            "PAK",
+            "PER",
+            "PHL",
+            "RUS",
+            "TGO",
+            "THA",
+            "TWN",
+            "TZA",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "DEU",
+            "EGY",
+            "FRA",
+            "GRC",
+            "ITA",
+            "POL",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "AUT",
+            "BFA",
+            "BGD",
+            "CHE",
+            "CIV",
+            "CMR",
+            "MLI",
+            "SGP"
+          ],
+          [
+            "ESP",
+            "MAR",
+            "PRT"
+          ]
+        ]
+      },
+      "2019": {
+        "nodes": 56,
+        "directed_edges": 143,
+        "edges": 125,
+        "communities": 6,
+        "sizes": [
+          16,
+          13,
+          12,
+          10,
+          3,
+          2
+        ],
+        "modularity": 0.3186,
+        "mean_conductance": 0.4605,
+        "groups": [
+          [
+            "AFG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CIV",
+            "CMR",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "PAK",
+            "SDN",
+            "VNM"
+          ],
+          [
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GRC",
+            "ITA",
+            "MAR",
+            "PRT",
+            "ROU",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "ARE",
+            "CHN",
+            "COL",
+            "KAZ",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "NGA",
+            "PHL",
+            "TGO",
+            "TZA",
+            "ZAF"
+          ],
+          [
+            "DOM",
+            "GTM",
+            "HND",
+            "MEX",
+            "MYS",
+            "NIC",
+            "PER",
+            "THA",
+            "TWN",
+            "USA"
+          ],
+          [
+            "IRN",
+            "RUS",
+            "UZB"
+          ],
+          [
+            "AUT",
+            "MLI"
+          ]
+        ]
+      }
+    },
+    "events": [
+      {
+        "from": 2010,
+        "to": 2011,
+        "counts": {
+          "split": 2,
+          "birth": 26
+        },
+        "accepted_edges": 4,
+        "details": [
+          {
+            "type": "split",
+            "source_sizes": [
+              38
+            ],
+            "target_sizes": [
+              18,
+              2
+            ],
+            "flow": 19
+          },
+          {
+            "type": "split",
+            "source_sizes": [
+              17
+            ],
+            "target_sizes": [
+              8,
+              6
+            ],
+            "flow": 12
+          }
+        ]
+      },
+      {
+        "from": 2011,
+        "to": 2012,
+        "counts": {
+          "split": 1,
+          "continuation": 3,
+          "death": 26,
+          "birth": 3
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "split",
+            "source_sizes": [
+              18
+            ],
+            "target_sizes": [
+              14,
+              7
+            ],
+            "flow": 16
+          }
+        ]
+      },
+      {
+        "from": 2012,
+        "to": 2013,
+        "counts": {
+          "continuation": 1,
+          "merge": 2,
+          "death": 3,
+          "birth": 1
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "merge",
+            "source_sizes": [
+              14,
+              7
+            ],
+            "target_sizes": [
+              23
+            ],
+            "flow": 21
+          },
+          {
+            "type": "merge",
+            "source_sizes": [
+              11,
+              8
+            ],
+            "target_sizes": [
+              20
+            ],
+            "flow": 17
+          }
+        ]
+      },
+      {
+        "from": 2013,
+        "to": 2014,
+        "counts": {
+          "split": 1,
+          "complex": 1,
+          "continuation": 1,
+          "birth": 2
+        },
+        "accepted_edges": 7,
+        "details": [
+          {
+            "type": "split",
+            "source_sizes": [
+              23
+            ],
+            "target_sizes": [
+              13,
+              7
+            ],
+            "flow": 19
+          },
+          {
+            "type": "complex",
+            "source_sizes": [
+              20,
+              16
+            ],
+            "target_sizes": [
+              18,
+              15,
+              2
+            ],
+            "flow": 31
+          }
+        ]
+      },
+      {
+        "from": 2014,
+        "to": 2015,
+        "counts": {
+          "merge": 1,
+          "complex": 1,
+          "continuation": 2,
+          "death": 1
+        },
+        "accepted_edges": 8,
+        "details": [
+          {
+            "type": "merge",
+            "source_sizes": [
+              18,
+              2
+            ],
+            "target_sizes": [
+              20
+            ],
+            "flow": 16
+          },
+          {
+            "type": "complex",
+            "source_sizes": [
+              15,
+              13,
+              7
+            ],
+            "target_sizes": [
+              22,
+              12
+            ],
+            "flow": 31
+          }
+        ]
+      },
+      {
+        "from": 2015,
+        "to": 2016,
+        "counts": {
+          "complex": 1,
+          "continuation": 2,
+          "death": 1
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              22,
+              12
+            ],
+            "target_sizes": [
+              19,
+              17
+            ],
+            "flow": 32
+          }
+        ]
+      },
+      {
+        "from": 2016,
+        "to": 2017,
+        "counts": {
+          "complex": 1,
+          "continuation": 1,
+          "split": 1,
+          "birth": 1
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              19,
+              2
+            ],
+            "target_sizes": [
+              16,
+              7
+            ],
+            "flow": 20
+          },
+          {
+            "type": "split",
+            "source_sizes": [
+              16
+            ],
+            "target_sizes": [
+              12,
+              3
+            ],
+            "flow": 14
+          }
+        ]
+      },
+      {
+        "from": 2017,
+        "to": 2018,
+        "counts": {
+          "complex": 1,
+          "continuation": 1
+        },
+        "accepted_edges": 8,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              18,
+              16,
+              12,
+              3,
+              2
+            ],
+            "target_sizes": [
+              35,
+              11,
+              3
+            ],
+            "flow": 47
+          }
+        ]
+      },
+      {
+        "from": 2018,
+        "to": 2019,
+        "counts": {
+          "complex": 1,
+          "merge": 1
+        },
+        "accepted_edges": 8,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              35,
+              8
+            ],
+            "target_sizes": [
+              16,
+              12,
+              10,
+              3,
+              2
+            ],
+            "flow": 40
+          },
+          {
+            "type": "merge",
+            "source_sizes": [
+              11,
+              3
+            ],
+            "target_sizes": [
+              13
+            ],
+            "flow": 13
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "country_count": 75,
+    "threshold_usd": 50000000,
+    "selected_countries": [
+      "AFG",
+      "ARE",
+      "ARG",
+      "AUS",
+      "AUT",
+      "BEL",
+      "BEN",
+      "BFA",
+      "BGD",
+      "BHR",
+      "BLR",
+      "BRA",
+      "CHE",
+      "CHL",
+      "CHN",
+      "CIV",
+      "COL",
+      "CZE",
+      "DEU",
+      "DZA",
+      "EGY",
+      "ESP",
+      "FRA",
+      "GBR",
+      "GEO",
+      "GRC",
+      "HKG",
+      "HUN",
+      "IDN",
+      "IND",
+      "IRN",
+      "IRQ",
+      "ISR",
+      "ITA",
+      "JOR",
+      "JPN",
+      "KEN",
+      "KGZ",
+      "KHM",
+      "KOR",
+      "KWT",
+      "LBN",
+      "LKA",
+      "LTU",
+      "MAR",
+      "MDG",
+      "MEX",
+      "MLI",
+      "MUS",
+      "MYS",
+      "NLD",
+      "OMN",
+      "PAK",
+      "PER",
+      "POL",
+      "PRT",
+      "QAT",
+      "RUS",
+      "SAU",
+      "SDN",
+      "SVN",
+      "SYR",
+      "TGO",
+      "THA",
+      "TJK",
+      "TKM",
+      "TUN",
+      "TUR",
+      "TWN",
+      "UKR",
+      "USA",
+      "UZB",
+      "VNM",
+      "YEM",
+      "ZAF"
+    ],
+    "by_year": {
+      "2010": {
+        "nodes": 51,
+        "directed_edges": 169,
+        "edges": 142,
+        "communities": 3,
+        "sizes": [
+          31,
+          18,
+          2
+        ],
+        "modularity": 0.2774,
+        "mean_conductance": 0.2807,
+        "groups": [
+          [
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CHN",
+            "CIV",
+            "COL",
+            "HKG",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MYS",
+            "PAK",
+            "PER",
+            "RUS",
+            "TGO",
+            "THA",
+            "TWN",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "CHE",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "SYR",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BEL",
+            "BFA"
+          ]
+        ]
+      },
+      "2011": {
+        "nodes": 55,
+        "directed_edges": 207,
+        "edges": 175,
+        "communities": 36,
+        "sizes": [
+          15,
+          5,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.0817,
+        "mean_conductance": 0.9699,
+        "groups": [
+          [
+            "AUS",
+            "BGD",
+            "BRA",
+            "CHN",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "MYS",
+            "PAK",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "BEL",
+            "CZE",
+            "DEU",
+            "FRA",
+            "POL"
+          ],
+          [
+            "ESP",
+            "PRT"
+          ],
+          [
+            "ARE"
+          ],
+          [
+            "ARG"
+          ],
+          [
+            "AUT"
+          ],
+          [
+            "BEN"
+          ],
+          [
+            "BFA"
+          ],
+          [
+            "BHR"
+          ],
+          [
+            "CHE"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "COL"
+          ],
+          [
+            "EGY"
+          ],
+          [
+            "GBR"
+          ],
+          [
+            "GRC"
+          ],
+          [
+            "IRN"
+          ],
+          [
+            "ITA"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "KHM"
+          ],
+          [
+            "LKA"
+          ],
+          [
+            "MAR"
+          ],
+          [
+            "MEX"
+          ],
+          [
+            "MLI"
+          ],
+          [
+            "MUS"
+          ],
+          [
+            "NLD"
+          ],
+          [
+            "PER"
+          ],
+          [
+            "RUS"
+          ],
+          [
+            "SYR"
+          ],
+          [
+            "TGO"
+          ],
+          [
+            "TJK"
+          ],
+          [
+            "TKM"
+          ],
+          [
+            "TUN"
+          ],
+          [
+            "TUR"
+          ],
+          [
+            "UZB"
+          ],
+          [
+            "ZAF"
+          ]
+        ]
+      },
+      "2012": {
+        "nodes": 54,
+        "directed_edges": 195,
+        "edges": 165,
+        "communities": 12,
+        "sizes": [
+          34,
+          7,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.0988,
+        "mean_conductance": 0.788,
+        "groups": [
+          [
+            "ARG",
+            "AUS",
+            "BGD",
+            "BRA",
+            "CHN",
+            "COL",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "HKG",
+            "IDN",
+            "IND",
+            "ITA",
+            "JPN",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MAR",
+            "MEX",
+            "MYS",
+            "PAK",
+            "PER",
+            "PRT",
+            "RUS",
+            "TGO",
+            "THA",
+            "TKM",
+            "TUR",
+            "TWN",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "CZE",
+            "DEU",
+            "FRA",
+            "POL",
+            "TUN"
+          ],
+          [
+            "ARE",
+            "IRN"
+          ],
+          [
+            "BEN",
+            "NLD"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CIV"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "MLI"
+          ],
+          [
+            "MUS"
+          ]
+        ]
+      },
+      "2013": {
+        "nodes": 57,
+        "directed_edges": 197,
+        "edges": 169,
+        "communities": 21,
+        "sizes": [
+          21,
+          8,
+          7,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.1995,
+        "mean_conductance": 0.8814,
+        "groups": [
+          [
+            "AUS",
+            "BGD",
+            "BRA",
+            "CHN",
+            "COL",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MYS",
+            "PAK",
+            "PER",
+            "TGO",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "BEL",
+            "CHE",
+            "DEU",
+            "FRA",
+            "NLD",
+            "POL",
+            "TUN"
+          ],
+          [
+            "EGY",
+            "ESP",
+            "GRC",
+            "ITA",
+            "MAR",
+            "PRT",
+            "TUR"
+          ],
+          [
+            "ARE",
+            "IRN"
+          ],
+          [
+            "CZE",
+            "MLI"
+          ],
+          [
+            "RUS",
+            "UZB"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "ARG"
+          ],
+          [
+            "BEN"
+          ],
+          [
+            "BFA"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CIV"
+          ],
+          [
+            "GBR"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "KHM"
+          ],
+          [
+            "MUS"
+          ],
+          [
+            "SYR"
+          ],
+          [
+            "TJK"
+          ],
+          [
+            "TKM"
+          ],
+          [
+            "UKR"
+          ]
+        ]
+      },
+      "2014": {
+        "nodes": 57,
+        "directed_edges": 188,
+        "edges": 163,
+        "communities": 27,
+        "sizes": [
+          22,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "modularity": 0.0849,
+        "mean_conductance": 0.878,
+        "groups": [
+          [
+            "AUS",
+            "BGD",
+            "BRA",
+            "CHN",
+            "COL",
+            "EGY",
+            "HKG",
+            "IDN",
+            "IND",
+            "ITA",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MEX",
+            "PAK",
+            "PER",
+            "TGO",
+            "THA",
+            "TUR",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "BHR",
+            "MLI"
+          ],
+          [
+            "ARE",
+            "IRN"
+          ],
+          [
+            "BEL",
+            "FRA"
+          ],
+          [
+            "BEN",
+            "NLD"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ],
+          [
+            "DEU",
+            "TUN"
+          ],
+          [
+            "ESP",
+            "PRT"
+          ],
+          [
+            "RUS",
+            "UZB"
+          ],
+          [
+            "AFG"
+          ],
+          [
+            "ARG"
+          ],
+          [
+            "CHL"
+          ],
+          [
+            "CIV"
+          ],
+          [
+            "CZE"
+          ],
+          [
+            "GBR"
+          ],
+          [
+            "GRC"
+          ],
+          [
+            "KEN"
+          ],
+          [
+            "KGZ"
+          ],
+          [
+            "KHM"
+          ],
+          [
+            "MAR"
+          ],
+          [
+            "MUS"
+          ],
+          [
+            "MYS"
+          ],
+          [
+            "POL"
+          ],
+          [
+            "SYR"
+          ],
+          [
+            "TJK"
+          ],
+          [
+            "TKM"
+          ],
+          [
+            "ZAF"
+          ]
+        ]
+      },
+      "2015": {
+        "nodes": 52,
+        "directed_edges": 160,
+        "edges": 140,
+        "communities": 5,
+        "sizes": [
+          33,
+          13,
+          2,
+          2,
+          2
+        ],
+        "modularity": 0.234,
+        "mean_conductance": 0.3343,
+        "groups": [
+          [
+            "AFG",
+            "ARE",
+            "ARG",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CHN",
+            "COL",
+            "HKG",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MEX",
+            "MUS",
+            "MYS",
+            "PAK",
+            "PER",
+            "RUS",
+            "SDN",
+            "TGO",
+            "THA",
+            "TWN",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "DEU",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "AUT",
+            "MLI"
+          ],
+          [
+            "BEL",
+            "FRA"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ]
+        ]
+      },
+      "2016": {
+        "nodes": 52,
+        "directed_edges": 158,
+        "edges": 138,
+        "communities": 6,
+        "sizes": [
+          16,
+          15,
+          15,
+          2,
+          2,
+          2
+        ],
+        "modularity": 0.3317,
+        "mean_conductance": 0.3726,
+        "groups": [
+          [
+            "DEU",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GBR",
+            "GRC",
+            "ITA",
+            "LKA",
+            "MAR",
+            "PAK",
+            "POL",
+            "PRT",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "ARE",
+            "BEN",
+            "CHL",
+            "CHN",
+            "IRN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MDG",
+            "MEX",
+            "MUS",
+            "RUS",
+            "TGO",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "ARG",
+            "AUS",
+            "BGD",
+            "BRA",
+            "COL",
+            "HKG",
+            "IDN",
+            "IND",
+            "JPN",
+            "KOR",
+            "PER",
+            "THA",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "AUT",
+            "MLI"
+          ],
+          [
+            "BFA",
+            "CHE"
+          ],
+          [
+            "CIV",
+            "MYS"
+          ]
+        ]
+      },
+      "2017": {
+        "nodes": 55,
+        "directed_edges": 171,
+        "edges": 149,
+        "communities": 3,
+        "sizes": [
+          38,
+          15,
+          2
+        ],
+        "modularity": 0.2117,
+        "mean_conductance": 0.3978,
+        "groups": [
+          [
+            "ARE",
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CHE",
+            "CHL",
+            "CHN",
+            "CIV",
+            "COL",
+            "HKG",
+            "IDN",
+            "IND",
+            "IRN",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MDG",
+            "MEX",
+            "MLI",
+            "MUS",
+            "MYS",
+            "NLD",
+            "PAK",
+            "PER",
+            "RUS",
+            "SDN",
+            "TGO",
+            "THA",
+            "TWN",
+            "USA",
+            "UZB",
+            "VNM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "CZE",
+            "DEU",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "ITA",
+            "MAR",
+            "POL",
+            "PRT",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR"
+          ],
+          [
+            "BEL",
+            "FRA"
+          ]
+        ]
+      },
+      "2018": {
+        "nodes": 54,
+        "directed_edges": 165,
+        "edges": 143,
+        "communities": 4,
+        "sizes": [
+          32,
+          14,
+          5,
+          3
+        ],
+        "modularity": 0.1823,
+        "mean_conductance": 0.459,
+        "groups": [
+          [
+            "AUS",
+            "BEN",
+            "BFA",
+            "BGD",
+            "BRA",
+            "CHE",
+            "CIV",
+            "COL",
+            "EGY",
+            "ESP",
+            "GBR",
+            "GRC",
+            "HKG",
+            "IDN",
+            "IND",
+            "ITA",
+            "JPN",
+            "KOR",
+            "LKA",
+            "MAR",
+            "MUS",
+            "MYS",
+            "NLD",
+            "PAK",
+            "PER",
+            "PRT",
+            "THA",
+            "TKM",
+            "TUR",
+            "TWN",
+            "USA",
+            "VNM"
+          ],
+          [
+            "ARE",
+            "CHN",
+            "IRN",
+            "JOR",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "MDG",
+            "MEX",
+            "RUS",
+            "TGO",
+            "TJK",
+            "UZB",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "CZE",
+            "DEU",
+            "MLI",
+            "POL"
+          ],
+          [
+            "BEL",
+            "FRA",
+            "TUN"
+          ]
+        ]
+      },
+      "2019": {
+        "nodes": 50,
+        "directed_edges": 152,
+        "edges": 131,
+        "communities": 4,
+        "sizes": [
+          43,
+          3,
+          3,
+          1
+        ],
+        "modularity": 0.0534,
+        "mean_conductance": 0.6697,
+        "groups": [
+          [
+            "ARE",
+            "AUS",
+            "BEN",
+            "BGD",
+            "BRA",
+            "CHN",
+            "CIV",
+            "COL",
+            "EGY",
+            "ESP",
+            "FRA",
+            "GRC",
+            "HKG",
+            "IDN",
+            "IND",
+            "ITA",
+            "JOR",
+            "JPN",
+            "KEN",
+            "KGZ",
+            "KHM",
+            "KOR",
+            "LKA",
+            "MAR",
+            "MDG",
+            "MEX",
+            "MLI",
+            "MYS",
+            "PAK",
+            "PER",
+            "PRT",
+            "SDN",
+            "TGO",
+            "THA",
+            "TJK",
+            "TKM",
+            "TUN",
+            "TUR",
+            "TWN",
+            "USA",
+            "VNM",
+            "YEM",
+            "ZAF"
+          ],
+          [
+            "AUT",
+            "DEU",
+            "POL"
+          ],
+          [
+            "IRN",
+            "RUS",
+            "UZB"
+          ],
+          [
+            "AFG"
+          ]
+        ]
+      }
+    },
+    "events": [
+      {
+        "from": 2010,
+        "to": 2011,
+        "counts": {
+          "continuation": 1,
+          "split": 1,
+          "death": 1,
+          "birth": 33
+        },
+        "accepted_edges": 3,
+        "details": [
+          {
+            "type": "split",
+            "source_sizes": [
+              18
+            ],
+            "target_sizes": [
+              5,
+              2
+            ],
+            "flow": 6
+          }
+        ]
+      },
+      {
+        "from": 2011,
+        "to": 2012,
+        "counts": {
+          "merge": 1,
+          "continuation": 1,
+          "death": 33,
+          "birth": 10
+        },
+        "accepted_edges": 3,
+        "details": [
+          {
+            "type": "merge",
+            "source_sizes": [
+              15,
+              2
+            ],
+            "target_sizes": [
+              34
+            ],
+            "flow": 17
+          }
+        ]
+      },
+      {
+        "from": 2012,
+        "to": 2013,
+        "counts": {
+          "split": 1,
+          "continuation": 2,
+          "death": 9,
+          "birth": 16
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "split",
+            "source_sizes": [
+              34
+            ],
+            "target_sizes": [
+              21,
+              7,
+              2
+            ],
+            "flow": 30
+          }
+        ]
+      },
+      {
+        "from": 2013,
+        "to": 2014,
+        "counts": {
+          "complex": 1,
+          "split": 1,
+          "continuation": 2,
+          "death": 16,
+          "birth": 21
+        },
+        "accepted_edges": 7,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              21,
+              7
+            ],
+            "target_sizes": [
+              22,
+              2
+            ],
+            "flow": 24
+          },
+          {
+            "type": "split",
+            "source_sizes": [
+              8
+            ],
+            "target_sizes": [
+              2,
+              2
+            ],
+            "flow": 4
+          }
+        ]
+      },
+      {
+        "from": 2014,
+        "to": 2015,
+        "counts": {
+          "complex": 1,
+          "continuation": 3,
+          "death": 19
+        },
+        "accepted_edges": 9,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              22,
+              2,
+              2,
+              2,
+              2
+            ],
+            "target_sizes": [
+              33,
+              13
+            ],
+            "flow": 30
+          }
+        ]
+      },
+      {
+        "from": 2015,
+        "to": 2016,
+        "counts": {
+          "complex": 1,
+          "continuation": 2,
+          "death": 1,
+          "birth": 1
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              33,
+              13
+            ],
+            "target_sizes": [
+              16,
+              15,
+              15
+            ],
+            "flow": 43
+          }
+        ]
+      },
+      {
+        "from": 2016,
+        "to": 2017,
+        "counts": {
+          "complex": 1,
+          "death": 1,
+          "birth": 1
+        },
+        "accepted_edges": 6,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              16,
+              15,
+              15,
+              2,
+              2
+            ],
+            "target_sizes": [
+              38,
+              15
+            ],
+            "flow": 48
+          }
+        ]
+      },
+      {
+        "from": 2017,
+        "to": 2018,
+        "counts": {
+          "complex": 1,
+          "continuation": 1
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              38,
+              15
+            ],
+            "target_sizes": [
+              32,
+              14,
+              5
+            ],
+            "flow": 48
+          }
+        ]
+      },
+      {
+        "from": 2018,
+        "to": 2019,
+        "counts": {
+          "complex": 1,
+          "continuation": 1,
+          "birth": 1
+        },
+        "accepted_edges": 5,
+        "details": [
+          {
+            "type": "complex",
+            "source_sizes": [
+              32,
+              14,
+              3
+            ],
+            "target_sizes": [
+              43,
+              3
+            ],
+            "flow": 43
+          }
+        ]
+      }
+    ]
+  }
+]

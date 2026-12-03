@@ -1,0 +1,19 @@
+gradle.beforeProject { project ->
+    if (project.name != 'visualizeDynamicGraph') return
+    project.afterEvaluate {
+        def runnerSource = project.file('../evaluation/conditions/independent/GephiForceAtlasRunner.java')
+        def runnerClasses = project.layout.buildDirectory.dir('independent-gephi-runner')
+        def compileRunner = project.tasks.register('compileIndependentGephiRunner', JavaCompile) {
+            dependsOn project.tasks.named('classes')
+            source = project.files(runnerSource)
+            classpath = project.sourceSets.main.runtimeClasspath
+            destinationDirectory = runnerClasses
+        }
+        project.tasks.register('runIndependentGephiRunner', JavaExec) {
+            dependsOn compileRunner
+            classpath = project.sourceSets.main.runtimeClasspath + project.files(runnerClasses)
+            mainClass = 'GephiForceAtlasRunner'
+            args(project.property('independentGephiInput'), project.property('independentGephiOutput'))
+        }
+    }
+}

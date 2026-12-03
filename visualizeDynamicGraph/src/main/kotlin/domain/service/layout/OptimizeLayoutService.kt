@@ -100,7 +100,7 @@ class OptimizeLayoutService {
         transitionEdges: Map<Pair<MetaNodeId, MetaNodeId>, Double>,
         radiusByMetaNode: Map<MetaNodeId, Double>,
         iterations: Int = 200,
-        learningRate: Double = 0.01, // Scale each update to allow movement beyond a fine adjustment.
+        learningRate: Double = 0.001, // Scale each update to allow movement beyond a fine adjustment.
     ): List<LayoutOptimizationMetrics> {
         val structuralEdgePairs = structuralEdges.map { canonicalPair(it.source, it.target) }.toSet()
         val structuralAdjacency = buildAdjacency(structuralEdges)

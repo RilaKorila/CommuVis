@@ -16,6 +16,12 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
+For the optional `--generate` mode of the dashboard pipeline, install the compatibility dependency needed by TNetwork.
+
+```bash
+python -m pip install 'setuptools<81'
+```
+
 ## Quick start
 
 Create a small example with two communities at each of two timestamps, then run the standard pipeline.
@@ -58,7 +64,11 @@ cd visualizeDynamicGraph
 
 ```bash
 (cd visualizeDynamicGraph && ./gradlew test)
-python -m pytest dashboard_pipeline/tests test_main_window_contract.py
+python -m pytest --import-mode=importlib dashboard_pipeline/tests evaluation/tests test_main_window_contract.py
 ```
 
 The Python suite includes an end-to-end run of the Kotlin and Python pipeline.
+
+## Paper reproduction
+
+See [Paper reproduction](reproduction/README.md) for the datasets, the A/B/C layout commands, the verified measurements, and the user study materials.

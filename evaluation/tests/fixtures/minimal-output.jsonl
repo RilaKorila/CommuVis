@@ -1,0 +1,1 @@
+{"schema_version":"evaluation-output/v1","dataset":"fixture","window":null,"timestamp":0,"condition":"A","mode":null,"seed":7,"commit":"fixture-commit","input_hash":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","weight":0.0,"iteration":0,"missing_reason":null,"metric":"edge_length","value":0.25}

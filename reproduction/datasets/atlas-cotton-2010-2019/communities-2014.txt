@@ -1,0 +1,3 @@
+0	["AFG", "AUT", "BEL", "BFA", "CHE", "CZE", "DEU", "EGY", "ESP", "FRA", "GBR", "GRC", "ITA", "MAR", "NLD", "PAK", "POL", "PRT", "ROU", "SGP", "SYR", "TJK", "TKM", "TUN", "TUR"]
+1	["ARE", "ARG", "BEN", "BHR", "CHL", "CHN", "CIV", "CMR", "COL", "KAZ", "KEN", "KGZ", "KHM", "MEX", "MLI", "MRT", "MUS", "NGA", "PHL", "RUS", "TGO", "TZA", "UZB", "ZAF"]
+2	["AUS", "BGD", "BRA", "CAN", "DOM", "GTM", "HKG", "HND", "IDN", "IND", "IRN", "JPN", "KOR", "LKA", "MYS", "PER", "THA", "TWN", "USA", "VNM"]
