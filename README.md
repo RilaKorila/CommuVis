@@ -24,21 +24,17 @@ python -m pip install 'setuptools<81'
 
 ## Quick start
 
-Create a small example with two communities at each of two timestamps, then run the standard pipeline.
+Run the standard pipeline on the included [Hai Jin DBLP coauthorship network](reproduction/datasets/dblp-hai-jin-2005-2019/) from 2005 to 2019.
 
 ```bash
-mkdir -p outputs/quick-start-input
-printf 'a\tb\nb\tc\nc\td\nd\te\te\tf\n' > outputs/quick-start-input/graph-0.txt
-printf 'a\tb\nb\tc\nc\td\nd\te\ne\tf\n' > outputs/quick-start-input/graph-1.txt
-printf '0\t[a, b, c]\n1\t[d, e, f]\n' > outputs/quick-start-input/communities-0.txt
-printf '0\t[a, b, d]\n1\t[c, e, f]\n' > outputs/quick-start-input/communities-1.txt
-
 PYTHON_BIN="$(command -v python)" \
   ./dashboard_pipeline/pipeline/run_tnetwork_to_layout.sh \
-  --input-dir outputs/quick-start-input
+  --input-dir reproduction/datasets/dblp-hai-jin-2005-2019
 ```
 
 Open `step3_python_visualizations/dashboard/dashboard-overview.html` or `dashboard-long-lived.html` under the run directory printed by the pipeline. The HTML embeds its JavaScript and can be opened offline. The Kotlin artifacts, including `community-transition-graph.json` and `window-manifest.json`, are under `step2_window_layout/`.
+
+In the Overview Dashboard, select the 2010–2011 merge in the Alluvial View to see the participating communities in the Graph Views.
 
 ## Input format
 
@@ -57,7 +53,7 @@ For layout and transition artifacts alone, run the app from `visualizeDynamicGra
 
 ```bash
 cd visualizeDynamicGraph
-./gradlew run --args="../outputs/quick-start-input ../outputs/kotlin-only"
+./gradlew run --args="../reproduction/datasets/dblp-hai-jin-2005-2019 ../outputs/kotlin-hai-jin"
 ```
 
 ## Tests
